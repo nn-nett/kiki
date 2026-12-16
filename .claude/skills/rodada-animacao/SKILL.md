@@ -73,7 +73,7 @@ Responda curto: arquivos criados, o que mudou e por quê, dúvidas pro dono.
    - Republique no artifact da animação com o parâmetro `url` (lista em `CONTINUAR.md`).
    - Mande o quadro antes/depois e o spritemap com SendUserFile.
    - Explique em português simples: o que mudou e por quê. Feche com as perguntas numeradas.
-6. **Salvar.** Commit pequeno e push em `claude/charming-gates-tf2lki`. Atualize o log da animação, o `STATUS.md`
+6. **Salvar.** Commit pequeno e push em `main`. Atualize o log da animação, o `STATUS.md`
    e o `CLAUDE.md`. Commite trabalho em andamento também: o worker pode reiniciar e o scratchpad some.
 7. **Aprovou?** Só com aprovação explícita do dono, vendo:
    - Entrada em `sprites/final/aprovadas.json` com `"status": "VALIDADO"` e a frase dele.

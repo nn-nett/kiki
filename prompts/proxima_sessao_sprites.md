@@ -5,7 +5,7 @@ perguntas pendentes, preencha no fim antes de colar.
 
 ---
 
-Vamos continuar a Fase 0 (sprites) da Kiara no repo nn-nett/kiki, branch claude/charming-gates-tf2lki.
+Vamos continuar a Fase 0 (sprites) da Kiara no repo nn-nett/kiki, branch main (sprites e app juntos desde 16/12/2026).
 
 Antes de qualquer coisa:
 1. git pull dessa branch.

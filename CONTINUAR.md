@@ -5,7 +5,7 @@ continua de onde a anterior parou, sem depender da memória da conversa.
 
 ## 1. Começo de sessão
 
-1. Branch `claude/charming-gates-tf2lki` (repo `nn-nett/kiki`): `git pull origin claude/charming-gates-tf2lki`.
+1. Branch `main` (repo `nn-nett/kiki`): `git pull origin main`. Desde 16/12/2026 sprites e app ficam juntos nela; as branches `claude/*` antigas são só histórico.
 2. Leia nesta ordem:
    - `CLAUDE.md` (já carrega sozinho);
    - `STATUS.md`: o que está validado, o que falta e a sugestão pra cada pendência;

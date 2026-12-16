@@ -4,9 +4,8 @@ Painel único do projeto. Atualizado em 13/11. Quem aprova é o dono, vendo. Nad
 ele dizer, e tudo o que está validado está em `sprites/final/` com `"status": "VALIDADO"` em
 `sprites/final/aprovadas.json`.
 
-Fase atual: **Fase 0 (sprites)**, nesta branch (`claude/charming-gates-tf2lki`). O app do Windows (Fase 1)
-anda em outra sessão, na branch `claude/pixel-pai-windows-bar-qx0qjl`, com o prompt
-`prompts/app_animacoes_compostas.md`.
+Fase atual: **Fase 0 (sprites)**. Desde 16/12/2026 sprites e app do Windows (Fase 1, prompt
+`prompts/app_animacoes_compostas.md`) ficam juntos na branch `main`.
 
 ## ✅ Validado (pronto pro app)
 

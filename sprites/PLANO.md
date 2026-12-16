@@ -129,7 +129,7 @@ sempre recebe duas imagens e um critério só. Gosto e anatomia geral ficam com 
 ## Etapas
 
 Cada etapa termina com: commit pequeno + `CLAUDE.md` atualizado + push em
-`claude/charming-gates-tf2lki`. **Nenhum sprite avança sem sua aprovação visual.**
+`main`. **Nenhum sprite avança sem sua aprovação visual.**
 
 ### Etapa 0 — Ferramentas (não precisa de aprovação de sprite)
 
