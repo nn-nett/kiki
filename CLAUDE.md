@@ -7,6 +7,16 @@ pelos grisalhos/brancos no focinho, ao redor dos olhos e espalhados pelo rosto**
 
 **Como trabalhamos (regras, papéis Opus/Sonnet/Haiku, ciclo sprite → app, GitHub): leia `PROCESSO.md`.**
 
+## Começando uma sessão nova (leia primeiro)
+
+- **`STATUS.md`**: painel do que está ✅ validado (em `sprites/final/`, com `"status": "VALIDADO"` em
+  `aprovadas.json`), do que ⏳ falta o dono validar (com link, arquivos e sugestão) e do que 🔲 não começou.
+- **`CONTINUAR.md`**: método de trabalho (multi-agentes), regras do dono, páginas publicadas e como republicar,
+  comandos e lições técnicas.
+- Skills do projeto: **`rodada-animacao`** (rodada de animação nova/refeita, com o briefing do desenhista) e
+  **`ajuste-sprite`** (ajuste fino de pixels).
+- Prompt pronto pra abrir a próxima sessão: `prompts/proxima_sessao_sprites.md`.
+
 ## Sprites prontos pra implementação (leia primeiro se for mexer no app)
 
 O dono vai implementar o app (Fase 1) em outra sessão com o que já está aprovado; a Fase 0
@@ -33,8 +43,8 @@ O dono vai implementar o app (Fase 1) em outra sessão com o que já está aprov
   o tamanho na Fase 1. Simulação já tem "Taskbar em cima" (padrão).
 - **Comportamento de referência:** simulação https://claude.ai/artifact/GmRRzGRh512wQHAbToic6Y
   (`sprites/tools/sim_template.html`, objeto `BRAIN`).
-- **Ainda não aprovados** (não usar como final): correndo, dormindo (+ travesseiro), transições; o `ofegante`
-  parado está sendo refeito (o dono escolhe entre A2, meio-termo e A3).
+- **Ainda não aprovados** (não usar como final): olhar pro outro lado (rodada 5), correndo, dormindo (+ travesseiro),
+  transições; o `ofegante` parado está sendo refeito (o dono escolhe entre A2, meio-termo e A3). Ver `STATUS.md`.
 - Pra regenerar os finais: `python3 sprites/tools/export_final.py` (lê `sprites/final/aprovadas.json`).
 
 ## Estado do projeto
@@ -127,6 +137,8 @@ O dono vai implementar o app (Fase 1) em outra sessão com o que já está aprov
   olhos; pelos brancos salpicados pela cabeça.
 - Tan: bochechas, sobrancelhas (pontinhos), garganta, peito (com mancha clara
   cremosa no centro), pernas e patas.
+- Peito de frente (fotos `kiki_frente_*`): garganta castanha, babador grisalho embaixo, duas marcas castanhas
+  descendo dos ombros em V e a mancha clara no esterno, no bico do V.
 - Olhos castanhos (o dono corrigiu: nada de catarata/névoa azulada; o azulado das
   fotos é reflexo). Cor E #4a2c1e com 1 pixel de brilho B.
 - Corpo compacto e robusto, pernas finas.
@@ -138,7 +150,41 @@ O dono vai implementar o app (Fase 1) em outra sessão com o que já está aprov
   em 1 px, só mexe o que tem motivo, mesma cachorra sempre, preparação → pico → volta, relógios separados) e as
   receitas replicáveis (remendo + âncora, troca de cabeça, ciclo de pernas, respiração de 1 px, rabo como peça).
   Ler antes de começar uma animação nova.
+  **Reanálise geral (11/11)** no fim do mesmo arquivo: aprovadas continuam de pé; galope precisa ser refeito a partir de
+  duas poses-chave (v4 encolhe demais, v5 estica demais e fica rígida); as três opções do ofegante parado são iguais em
+  tamanho real; e cinco regras de trabalho novas (decidir em tamanho real, vista intermediária = híbrido das pontas
+  aprovadas, posição por medida, mesma marca em todas as vistas, poses-chave primeiro).
 
+- **Desafio "olhar pro outro lado"** (pedido do dono, 15/10: "ela vai girar a cabeça, o pescoço faz o movimento com
+  um pouco do peito, a pata do lado oposto sobe"): rascunho pra escolha em https://claude.ai/artifact/3UZmRxjPuafFXo6uhw1674
+  (cópia em `sprites/previews/virar/`). A) olhar pra trás (`anims/virar_A.json`, 6 frames, pico 0,7 s) e B) meia-volta
+  passando de frente (`anims/virar_B.json`, 7 frames, começa em `parada` e termina em `parada_esquerda`). Peças
+  `parts/32/*virar*` (cabeça de frente nova = identidade), raciocínio em `parts/32/virar_log.md` (a pata que sobe é a
+  da frente de fora da curva, a "de longe"). O piscar não tem remendo pras cabeças novas (olho = null no virar).
+  Rodada 2 (15/10, dono: "a pata que levanta é a outra da frente, na parada"; "quando ela girar o corpo todo, as
+  patas todas colaboram, não só uma"): `anims/virar_A2.json` (sobe a pata da frente de perto) e `virar_B2.json`
+  (8 frames, as quatro patas dão passinhos de 1 px durante a meia-volta); peças `legs_virar2*`. Na mesma prévia.
+  Rodada 3 (15/10, com as fotos de frente `reference/kiki_frente_*.jpg` que o dono mandou): cara de frente refeita
+  (`head_virar_frente2`, `head_virar34_2`/`_esq2`, `torso_virar_frente2`): orelhas escuras por dentro (D, ponta K,
+  base t), ponto grisalho na testa, peito de frente com faixa tan sob o queixo, centro grisalho e laterais tan.
+  Receitas `virar_A3`/`virar_B3` (= A2/B2 com as peças novas). Antes/depois em `sprites/previews/virar/quadro_rodada3.png`.
+  A cabeça de frente tem dois olhos (`@socket.olho` 4,9 e `olho2` 9,9): o export do piscar ainda só põe um olho por
+  cabeça. Dúvida pro dono: escurecer também o dentro da orelha de perfil (hoje castanho, aprovado)?
+  Rodada 4 (16/10, dono: "B3 f1 e f4 estão esquisitos, A3 f1 e f5 também" = todos os frames da cabeça 3/4; gostou do
+  A3 f4 = corpo de perfil + cabeça de frente; "no de frente só precisa deixar o peito mais fiel e melhorar a pata"):
+  3/4 nova derivada da `head_virar_frente2` (`head_virar34_3a` focinho +1 px, `_3b` +2 px, com `_esq`), peito de frente
+  pelas fotos (`torso_virar_frente3`, `torso_virar34_3`/`_esq3`: babador G, dois triângulos t, 1 px W no esterno),
+  patas de frente retas com pezinho redondo (`legs_virar_frente3*`). Receitas `virar_A4a/b`, `virar_B4a/b` e a nova
+  **`olhar_voce`** (cabeça vira pra frente, segura 1,5 s, pisca nos dois olhos com remendos em `olho` e `olho2`, volta;
+  ideia pra reação ao mouse/clique). Quadros em `sprites/previews/virar/quadro_rodada4_*.png`; log seção 9.
+  **Rodada 5 (11/11, dono: "dá uma reanalisada em tudo e faz essa última animação" com o modelo novo): redesenhada na
+  sessão principal, pra aprovação.** Receitas `virar_B5` (meia-volta), `virar_A5` (olhar pra trás, pico = 3/4 do outro
+  lado por cima do ombro, não mais o perfil espelhado) e `olhar_voce5` (piscada de frente com um remendo só pros dois
+  olhos: `olho_frente_meio`/`olho_frente_fechado`). Peças com sufixo `5`: cabeça 3/4 híbrida (`head_virar34_5`: metade
+  de frente, metade perfil), corpo de frente em escudo com o peito em V + mancha W (`torso_virar_frente5`,
+  `legs_virar_frente5*`), corpo 3/4 (`torso_virar34_5`, `legs_virar34_5*`), tronco do pico (`torso_virarA5`), e os
+  espelhos `_esq5`. Antes/depois em `sprites/previews/virar/quadro_rodada5.png`; log seção 10. As rodadas 1-4 ficam
+  como histórico.
 - **Frames de transição entre estados** (pedido pra "amanhã", 14/10): parado → andando,
   andando → correndo, correndo → andando, andando → parado, parado → latindo etc. Ideia: 1-3 frames
   curtos por transição (ex.: pata levantando antes do primeiro passo, corpo inclinando antes do
@@ -156,6 +202,15 @@ O dono vai implementar o app (Fase 1) em outra sessão com o que já está aprov
   com `tools/alongar.py` (estica o tronco numa coluna só de pelo preto; no frame recolhido as patas da frente e de
   trás foram separadas à mão). Comparação com a atual e a v3 em https://claude.ai/artifact/8mDaYnhGo8hGKTrh5hvmm1;
   esperando a escolha (+3 ou +4) e quais "elementos bons" da página offline antiga ele quer de volta.
+  **Galope v5** (15/10, depois de "parece que ela tem dwarfismo", "o corpo tá muito compacto", "deixa o corpo mais
+  longo"): redesenhado do zero com as medidas da pose parada: tronco de 27-30 colunas em todos os frames (parada
+  23), pernas do comprimento da parada que esticam no galope, `head_run` igual, quadro 40x32, 6×70 ms, 2 px/frame
+  (`anims/galope_v5.json`, peças `legs_galope0-5` + `torso_galope_*`, seção v5 no `run_log.md`, fonte editável no
+  scratch do desenhista). Comparação com a v4 em https://claude.ai/artifact/8mDaYnhGo8hGKTrh5hvmm1. A simulação
+  ainda não roda quadros mais largos que 32 (`sim_page.py` precisa usar o `canvas` da receita).
+  Depois: "aumenta o pescoço nos dois galopes pra nós ver" → pescoço +2 e +4 px na v5 e na v4 (`head_run` igual, só
+  mais pra frente; peito/barriga/pernas/rabo iguais): `anims/galope_v5_pescoco2/4.json` (42/44 px) e
+  `anims/run_v4_pescoco2/4.json` (34/36 px), peças com sufixo `_p2`/`_p4`. Os seis na página da corrida.
 - Kiki dormindo — **4 opções de frame pra validar**: A (de barriga) e B (enrolada), 32x32, e com o
   **travesseiro** que o dono sugeriu ("ela precisa de um travesseiro pra subir e dormir"): C (corpo no
   chão, peito/cabeça/pata apoiados no travesseiro) e D (inteira em cima, cabeça na beirada), quadro 44x32.
@@ -242,9 +297,10 @@ só marcar como ✅ com aprovação explícita.
   bake-off de rotas (A Claude desenha, B foto→pixels, C Canva, D Figma AI, E pixel a
   pixel com juiz). A estratégia antiga de adaptar o sheet de husky foi abandonada
   (opengameart segue bloqueado na rede do sandbox).
-- **Papéis dos modelos**: Opus (sessão principal) = diretor de arte, código central,
-  decisões e conversa com o dono; Sonnet (subagentes) = desenhista e scripts de rotina;
-  Haiku (subagentes) = juiz rápido A/B e conferências frame a frame.
+- **Papéis dos modelos** (detalhes em `CONTINUAR.md` e na skill `rodada-animacao`): sessão principal = diretor
+  de arte, código central, decisões, conversa com o dono e as peças de identidade (cabeça, rosto, vistas novas);
+  subagentes `general-purpose` em background, em paralelo = desenhistas (variações, frames do meio, espelhos) e
+  scripts de rotina; Haiku = juiz rápido A/B e conferências frame a frame.
 - Ferramentas em `sprites/tools/` (base comum em `common.py`): `rig.py`, `filters.py`,
   `lint.py` (paleta, pés no chão, contraste com a taskbar), `review.py` (folha com
   grade e foto), `compare.py` (A/B pro juiz), `similarity.py` (nota 0–100 vs. foto),
@@ -256,6 +312,8 @@ só marcar como ✅ com aprovação explícita.
   (folha de revisão com frames numerados, grade e régua; vai junto de toda prévia; o `preview_html.py`
   offline também embute, com toque pra ampliar só em CSS), `alongar.py` (corpo N px mais comprido sem redesenhar),
   `dois_relogios.py` (prévia de corpo e cabeça em ritmos separados, ex.: andando ofegante).
+  `bancada.py` (bancada de desenho: folha com o ampliado + tamanho real 2x/3x em fundo claro e escuro, e a checagem
+  de buracos/soltos; usar antes de mostrar qualquer coisa ao dono).
   Dependências: `sprites/requirements.txt`.
 - **Skill do projeto `ajuste-sprite`** (`.claude/skills/ajuste-sprite/SKILL.md`): o ciclo
   localizar → variantes → mostrar → aplicar → salvar, com as lições do dono (bordas X,
