@@ -1,6 +1,6 @@
 # Status da Kiara: o que está validado e o que falta
 
-Painel único do projeto. Atualizado em 13/11. Quem aprova é o dono, vendo. Nada entra como validado sem
+Painel único do projeto. Atualizado em 19/12. Quem aprova é o dono, vendo. Nada entra como validado sem
 ele dizer, e tudo o que está validado está em `sprites/final/` com `"status": "VALIDADO"` em
 `sprites/final/aprovadas.json`.
 
@@ -32,6 +32,22 @@ Pronto a pedido do dono (estrutura, conferido pixel a pixel contra os 80 frames 
 - **Componentes separados**: corpo sem cabeça, cabeças soltas e olho, pra montar combinações (ex.: piscar
   latindo). Ficam em `sprites/final/camadas/` e na chave `camadas` do JSON.
 - **Taskbar em cima da tela**: é como ele usa. Ela pisa na borda de baixo da taskbar.
+
+## ✅ Aprovado em 19/12/2026 (salvo, ainda fora de `sprites/final/`)
+
+O dono aprovou vendo, numa chamada. Ainda não passou pelo `export_final.py` nem entrou em `aprovadas.json`.
+
+- **Olhar pra trás com a patinha** (`anims/olhar_tras_pata.json`, peças novas `head_tras_relax` e
+  `legs_olhar_tras_pata` em `parts/32/`): a cabeça vai por cima do ombro, em perfil, e a pata da frente sobe e
+  encolhe pro lado em que ela olha. "Tá perfeito." Substitui o `virar_A5` da rodada 5.
+- **Respiração ofegante em resolução dobrada** (`parts/32x2/ofegante_M2x/`, 64x64, 2 frames de 130 ms): parte da
+  M; a barriga desce meio pixel até a patinha de trás e o peito abre só meio pixel.
+  **Atenção:** o projeto é "só 32". Falta decidir com o dono como a resolução dobrada entra no app e no export.
+- **Rabinho** (ainda não aprovado, só direção): peça separada, o toquinho inteiro gira na base, em resolução
+  dobrada. Ele gosta do rabinho em pé, curto e rápido, abanando contínuo. Olhar pra trás + rabinho abanando
+  juntos ficou "maravilhoso". Diagonal e encolhido não ficaram bons (encolhido deve só seguir a coluna, sem
+  subir). **Próximo passo:** definir com ele as posições-base do rabo por pose antes de escolher o abanar.
+  Rascunhos do rabo ainda fora do repo.
 
 ## ⏳ Falta o dono validar
 

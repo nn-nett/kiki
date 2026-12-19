@@ -1,0 +1,18 @@
+# olhar pra tras com orelhas 2 px mais baixas (relaxadas pra tras)
+# @anchor 6,13
+# @role cabeca
+................
+................
+....XX.......XKX
+....XDX.....XttX
+....XttX..KKXttX
+....KKKKKKKKtttK
+....KXKKKKKXttK.
+...XKKKKKKKKttX.
+...GKKGGGKKKKK..
+...KKKXBEGKKK...
+..XXWWXeEGKKKX..
+.XXWWWGKDtKKKX..
+.XXWWWWGttXKKX..
+..KKKGtttXKKKX..
+...GGGtttXKKKX..

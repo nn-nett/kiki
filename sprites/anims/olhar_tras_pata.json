@@ -1,0 +1,120 @@
+{
+ "name": "olhar_tras_pata",
+ "canvas": [
+  32,
+  32
+ ],
+ "loop": true,
+ "variants": {
+  "contorno": [
+   {
+    "filter": "outline",
+    "opts": {
+     "color": "G"
+    }
+   }
+  ],
+  "esquerda": [
+   "mirror"
+  ]
+ },
+ "frames": [
+  {
+   "duration": 300,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_base",
+     "at": [
+      0,
+      19
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "attach": "torso.pescoco"
+    }
+   ]
+  },
+  {
+   "base": 0,
+   "duration": 110,
+   "set": {
+    "head": {
+     "part": "head",
+     "offset": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 90,
+   "set": {
+    "legs": {
+     "part": "legs_virar2A_p2"
+    },
+    "torso": {
+     "part": "torso_virarA2"
+    },
+    "head": {
+     "part": "head_tras_relax",
+     "offset": [
+      -1,
+      2
+     ]
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 900,
+   "set": {
+    "legs": {
+     "part": "legs_olhar_tras_pata"
+    },
+    "torso": {
+     "part": "torso_virarA2"
+    },
+    "head": {
+     "part": "head_tras_relax",
+     "offset": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 110,
+   "set": {
+    "head": {
+     "part": "head",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    "legs": {
+     "part": "legs_virar2A_p2"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 400
+  }
+ ]
+}

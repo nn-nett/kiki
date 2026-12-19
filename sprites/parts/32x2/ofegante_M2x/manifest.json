@@ -1,0 +1,20 @@
+{
+ "name": "ofegante_M2x",
+ "canvas": [
+  64,
+  64
+ ],
+ "scale": "resolução dobrada (cada pixel da grade 32 vira 2x2; a barriga desce meio pixel)",
+ "loop": true,
+ "frames": [
+  {
+   "file": "ofegante_M2x_0.png",
+   "duration": 130
+  },
+  {
+   "file": "ofegante_M2x_1.png",
+   "duration": 130
+  }
+ ],
+ "aprovado": "19/12/2026: barriga até a patinha de trás, peito abre 1 px (grade 64) em vez de 2"
+}
