@@ -1,0 +1,6 @@
+# rabinho (toquinho) como camada separada; desenhado por cima do torso
+# @anchor 1,2
+# @role rabo
+XK..
+XKK.
+.KK.
