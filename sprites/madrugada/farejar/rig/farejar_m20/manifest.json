@@ -1,0 +1,175 @@
+{
+  "name": "farejar_m20",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "farejar_m20_0.png",
+      "duration": 400,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_1.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_2.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_3.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_4.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_5.png",
+      "duration": 45,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_6.png",
+      "duration": 45,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_7.png",
+      "duration": 45,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_8.png",
+      "duration": 45,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_9.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_10.png",
+      "duration": 55,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_11.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_12.png",
+      "duration": 180,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_13.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_14.png",
+      "duration": 90,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_15.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_16.png",
+      "duration": 90,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_17.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_18.png",
+      "duration": 90,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_19.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_20.png",
+      "duration": 260,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_21.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_22.png",
+      "duration": 45,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_23.png",
+      "duration": 40,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_24.png",
+      "duration": 40,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_25.png",
+      "duration": 40,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_26.png",
+      "duration": 40,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_27.png",
+      "duration": 40,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_28.png",
+      "duration": 40,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_29.png",
+      "duration": 40,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_30.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_31.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "farejar_m20_32.png",
+      "duration": 500,
+      "airborne": false
+    }
+  ]
+}

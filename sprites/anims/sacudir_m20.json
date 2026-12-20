@@ -1,0 +1,222 @@
+{
+ "name": "sacudir_m20",
+ "canvas": [
+  32,
+  32
+ ],
+ "loop": false,
+ "step_px": 0,
+ "_nota": "Sacudir o corpo (cachorro molhado), vista de lado. Começa e termina = parada. Cabeça sobe/desce 1 px por troca e as pontas das orelhas trocam de lado (trás/frente) a cada quadro; depois o corpo (linhas 15-20) vai 1 px pra frente e pra trás com as patas paradas; o toquinho fica pra cima e chega 1 quadro atrasado (onda da cabeça pro rabo).",
+ "variants": {
+  "contorno": [
+   {
+    "filter": "outline",
+    "opts": {
+     "color": "G"
+    }
+   }
+  ],
+  "esquerda": [
+   "mirror"
+  ]
+ },
+ "frames": [
+  {
+   "duration": 250,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_base",
+     "at": [
+      0,
+      19
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_semrabo",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "rabo_cima",
+     "at": [
+      3,
+      14
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "base": 0,
+   "duration": 80,
+   "set": {
+    "head": {
+     "offset": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 50,
+   "set": {
+    "head": {
+     "part": "m20sac_head_orelhatras",
+     "offset": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 50,
+   "set": {
+    "head": {
+     "part": "m20sac_head_orelhafrente",
+     "offset": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 50,
+   "set": {
+    "head": {
+     "part": "m20sac_head_orelhatras",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    "torso": {
+     "offset": [
+      1,
+      0
+     ]
+    },
+    "legs": {
+     "part": "m20sac_legs_frente"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 50,
+   "set": {
+    "head": {
+     "part": "m20sac_head_orelhafrente",
+     "offset": [
+      0,
+      0
+     ]
+    },
+    "torso": {
+     "offset": [
+      1,
+      0
+     ]
+    },
+    "legs": {
+     "part": "m20sac_legs_frente"
+    },
+    "rabo": {
+     "at": [
+      4,
+      14
+     ]
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 50,
+   "set": {
+    "head": {
+     "part": "m20sac_head_orelhatras",
+     "offset": [
+      0,
+      0
+     ]
+    },
+    "rabo": {
+     "at": [
+      4,
+      14
+     ]
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 50,
+   "set": {
+    "head": {
+     "part": "m20sac_head_orelhafrente",
+     "offset": [
+      0,
+      0
+     ]
+    },
+    "torso": {
+     "offset": [
+      -1,
+      0
+     ]
+    },
+    "legs": {
+     "part": "m20sac_legs_tras"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 60,
+   "set": {
+    "rabo": {
+     "at": [
+      2,
+      14
+     ]
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 300
+  }
+ ],
+ "sequence": [
+  0,
+  1,
+  2,
+  3,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ]
+}

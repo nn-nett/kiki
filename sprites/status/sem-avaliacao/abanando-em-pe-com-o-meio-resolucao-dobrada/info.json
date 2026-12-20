@@ -1,0 +1,20 @@
+{
+ "quadros": 4,
+ "canvas": [
+  64,
+  64
+ ],
+ "tempos_ms": [
+  38,
+  35,
+  38,
+  35
+ ],
+ "pecas": [
+  "quadro inteiro"
+ ],
+ "titulo": "Abanando em pé, com o meio (resolução dobrada)",
+ "status": "sem-avaliacao",
+ "motivo": "Toquinho girando na base, em 64x64.",
+ "onde_fica_a_fonte": "sprites/madrugada/rabinho/2x/parada_abanar_meio_2x/"
+}

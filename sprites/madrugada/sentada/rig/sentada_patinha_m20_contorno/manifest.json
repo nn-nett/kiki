@@ -1,0 +1,35 @@
+{
+  "name": "sentada_patinha_m20_contorno",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "sentada_patinha_m20_contorno_0.png",
+      "duration": 600,
+      "airborne": false
+    },
+    {
+      "file": "sentada_patinha_m20_contorno_1.png",
+      "duration": 110,
+      "airborne": false
+    },
+    {
+      "file": "sentada_patinha_m20_contorno_2.png",
+      "duration": 900,
+      "airborne": false
+    },
+    {
+      "file": "sentada_patinha_m20_contorno_3.png",
+      "duration": 110,
+      "airborne": false
+    },
+    {
+      "file": "sentada_patinha_m20_contorno_4.png",
+      "duration": 600,
+      "airborne": false
+    }
+  ]
+}

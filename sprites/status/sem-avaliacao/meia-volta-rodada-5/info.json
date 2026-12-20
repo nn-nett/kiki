@@ -1,0 +1,28 @@
+{
+ "receita": "sprites/anims/virar_B5.json",
+ "quadros": 8,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  300,
+  100,
+  110,
+  260,
+  100,
+  110,
+  100,
+  300
+ ],
+ "loop": false,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "8 de 8",
+ "titulo": "Meia-volta (rodada 5)",
+ "status": "sem-avaliacao",
+ "motivo": "Começa na parada e termina virada pro outro lado. Esperando sua avaliação desde 11/11.",
+ "onde_fica_a_fonte": "sprites/anims/virar_B5.json"
+}

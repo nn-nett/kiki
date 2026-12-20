@@ -1,0 +1,30 @@
+{
+  "name": "olhar_abanar_borrado_m20_contorno",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "olhar_abanar_borrado_m20_contorno_0.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_abanar_borrado_m20_contorno_1.png",
+      "duration": 40,
+      "airborne": false
+    },
+    {
+      "file": "olhar_abanar_borrado_m20_contorno_2.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_abanar_borrado_m20_contorno_3.png",
+      "duration": 40,
+      "airborne": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+ "receita": "sprites/anims/ofegante.json",
+ "quadros": 2,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  130,
+  130
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "2 de 2",
+ "titulo": "Ofegante parada",
+ "status": "validado",
+ "motivo": "Validado em 15/10 e no app. Você pediu outra respiração; as opções estão em \"Sem avaliação\".",
+ "onde_fica_a_fonte": "sprites/final/frames/ofegante/"
+}

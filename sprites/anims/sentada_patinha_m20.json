@@ -1,0 +1,117 @@
+{
+ "name": "sentada_patinha_m20",
+ "canvas": [
+  32,
+  32
+ ],
+ "loop": true,
+ "variants": {
+  "contorno": [
+   {
+    "filter": "outline",
+    "opts": {
+     "color": "G"
+    }
+   }
+  ],
+  "esquerda": [
+   "mirror"
+  ]
+ },
+ "frames": [
+  {
+   "duration": 600,
+   "parts": [
+    {
+     "id": "corpo",
+     "part": "m20sent_corpo",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "attach": "corpo.pescoco"
+    }
+   ]
+  },
+  {
+   "duration": 110,
+   "parts": [
+    {
+     "id": "corpo",
+     "part": "m20sent_pata1",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "attach": "corpo.pescoco"
+    }
+   ]
+  },
+  {
+   "duration": 900,
+   "parts": [
+    {
+     "id": "corpo",
+     "part": "m20sent_pata2",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "attach": "corpo.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 110,
+   "parts": [
+    {
+     "id": "corpo",
+     "part": "m20sent_pata1",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "attach": "corpo.pescoco"
+    }
+   ]
+  },
+  {
+   "duration": 600,
+   "parts": [
+    {
+     "id": "corpo",
+     "part": "m20sent_corpo",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "attach": "corpo.pescoco"
+    }
+   ]
+  }
+ ]
+}

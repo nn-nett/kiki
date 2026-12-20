@@ -1,0 +1,110 @@
+{
+  "name": "olhar_tras_abanar_2x",
+  "canvas": [
+    64,
+    64
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "olhar_tras_abanar_2x_0.png",
+      "duration": 300
+    },
+    {
+      "file": "olhar_tras_abanar_2x_1.png",
+      "duration": 110
+    },
+    {
+      "file": "olhar_tras_abanar_2x_2.png",
+      "duration": 90
+    },
+    {
+      "file": "olhar_tras_abanar_2x_3.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_4.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_5.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_6.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_7.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_8.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_9.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_10.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_11.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_12.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_13.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_14.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_15.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_16.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_17.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_18.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_19.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_20.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_21.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_22.png",
+      "duration": 45
+    },
+    {
+      "file": "olhar_tras_abanar_2x_23.png",
+      "duration": 110
+    },
+    {
+      "file": "olhar_tras_abanar_2x_24.png",
+      "duration": 400
+    }
+  ]
+}

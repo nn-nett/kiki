@@ -1,0 +1,21 @@
+{
+ "receita": "sprites/anims/dormir_A_resp2_m20.json",
+ "quadros": 2,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  900,
+  1200
+ ],
+ "loop": true,
+ "pecas": [
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "2 de 2",
+ "titulo": "Dormindo de barriga, respirando (2 quadros)",
+ "status": "sem-avaliacao",
+ "motivo": "Só as costas sobem 1 px.",
+ "onde_fica_a_fonte": "sprites/madrugada/dormindo/rig/dormir_A_resp2_m20/"
+}

@@ -1,0 +1,33 @@
+{
+ "receita": "sprites/anims/abanar.json",
+ "quadros": 13,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  400,
+  70,
+  70,
+  70,
+  70,
+  70,
+  70,
+  70,
+  70,
+  70,
+  70,
+  70,
+  600
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo",
+  "rabo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "13 de 13",
+ "titulo": "Abanar (rascunho de 19/12)",
+ "status": "descartado",
+ "motivo": "Substituído: refeito na madrugada."
+}

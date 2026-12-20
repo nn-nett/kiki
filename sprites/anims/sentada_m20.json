@@ -1,0 +1,59 @@
+{
+ "name": "sentada_m20",
+ "canvas": [
+  32,
+  32
+ ],
+ "loop": true,
+ "variants": {
+  "contorno": [
+   {
+    "filter": "outline",
+    "opts": {
+     "color": "G"
+    }
+   }
+  ],
+  "esquerda": [
+   "mirror"
+  ]
+ },
+ "frames": [
+  {
+   "duration": 600,
+   "parts": [
+    {
+     "id": "corpo",
+     "part": "m20sent_corpo",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "attach": "corpo.pescoco"
+    }
+   ]
+  },
+  {
+   "duration": 600,
+   "parts": [
+    {
+     "id": "corpo",
+     "part": "m20sent_corpo_insp",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "attach": "corpo.pescoco"
+    }
+   ]
+  }
+ ]
+}

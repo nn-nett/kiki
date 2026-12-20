@@ -1,0 +1,21 @@
+{
+  "name": "espreguicar_m20",
+  "canvas": [32, 32],
+  "loop": true,
+  "sequence": [0, 1, 2, 3, 4, 3, 2, 1, 0],
+  "variants": {
+    "contorno": [{"filter": "outline", "opts": {"color": "G"}}],
+    "esquerda": ["mirror"]
+  },
+  "frames": [
+    {"duration": 400, "parts": [
+      {"id": "legs", "part": "legs_base", "at": [0, 19]},
+      {"id": "torso", "part": "torso", "at": [0, 0]},
+      {"id": "head", "part": "head", "attach": "torso.pescoco", "offset": [0, 0]}
+    ]},
+    {"base": 0, "duration": 110, "set": {"legs": {"part": "m20esp_pernas_esp1"}, "torso": {"part": "m20esp_torso_esp1"}}},
+    {"base": 0, "duration": 110, "set": {"legs": {"part": "m20esp_pernas_esp2"}, "torso": {"part": "m20esp_torso_esp2"}}},
+    {"base": 0, "duration": 110, "set": {"legs": {"part": "m20esp_pernas_esp3"}, "torso": {"part": "m20esp_torso_esp3"}}},
+    {"base": 0, "duration": 1100, "set": {"legs": {"part": "m20esp_pernas_esp4"}, "torso": {"part": "m20esp_torso_esp4"}, "head": {"offset": [1, 0]}}}
+  ]
+}

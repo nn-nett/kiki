@@ -1,0 +1,50 @@
+{
+  "name": "salto_m20_esquerda",
+  "canvas": [
+    40,
+    32
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "file": "salto_m20_esquerda_0.png",
+      "duration": 250,
+      "airborne": false
+    },
+    {
+      "file": "salto_m20_esquerda_1.png",
+      "duration": 140,
+      "airborne": false
+    },
+    {
+      "file": "salto_m20_esquerda_2.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "salto_m20_esquerda_3.png",
+      "duration": 90,
+      "airborne": true
+    },
+    {
+      "file": "salto_m20_esquerda_4.png",
+      "duration": 90,
+      "airborne": true
+    },
+    {
+      "file": "salto_m20_esquerda_5.png",
+      "duration": 80,
+      "airborne": false
+    },
+    {
+      "file": "salto_m20_esquerda_6.png",
+      "duration": 110,
+      "airborne": false
+    },
+    {
+      "file": "salto_m20_esquerda_7.png",
+      "duration": 300,
+      "airborne": false
+    }
+  ]
+}

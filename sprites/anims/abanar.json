@@ -1,0 +1,152 @@
+{
+ "name": "abanar",
+ "canvas": [
+  32,
+  32
+ ],
+ "loop": true,
+ "frames": [
+  {
+   "duration": 400,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_base",
+     "at": [
+      0,
+      19
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_semrabo",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "attach": "torso.pescoco"
+    },
+    {
+     "id": "rabo",
+     "part": "rabo_cima",
+     "at": [
+      3,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {
+    "rabo": {
+     "part": "rabo_esq"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {
+    "rabo": {
+     "part": "rabo_cima"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {
+    "rabo": {
+     "part": "rabo_dir"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {
+    "rabo": {
+     "part": "rabo_cima"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {
+    "rabo": {
+     "part": "rabo_esq"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {
+    "rabo": {
+     "part": "rabo_cima"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {
+    "rabo": {
+     "part": "rabo_dir"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {
+    "rabo": {
+     "part": "rabo_cima"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {
+    "rabo": {
+     "part": "rabo_esq"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {
+    "rabo": {
+     "part": "rabo_cima"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {
+    "rabo": {
+     "part": "rabo_dir"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "duration": 600,
+   "set": {
+    "rabo": {
+     "part": "rabo_cima"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "galope_amplo_m20_esquerda",
+  "canvas": [
+    36,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "galope_amplo_m20_esquerda_0.png",
+      "duration": 75,
+      "airborne": false
+    },
+    {
+      "file": "galope_amplo_m20_esquerda_1.png",
+      "duration": 75,
+      "airborne": false
+    },
+    {
+      "file": "galope_amplo_m20_esquerda_2.png",
+      "duration": 75,
+      "airborne": true
+    },
+    {
+      "file": "galope_amplo_m20_esquerda_3.png",
+      "duration": 75,
+      "airborne": false
+    },
+    {
+      "file": "galope_amplo_m20_esquerda_4.png",
+      "duration": 75,
+      "airborne": false
+    },
+    {
+      "file": "galope_amplo_m20_esquerda_5.png",
+      "duration": 75,
+      "airborne": true
+    }
+  ]
+}

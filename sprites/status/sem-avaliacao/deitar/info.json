@@ -1,0 +1,28 @@
+{
+ "receita": "sprites/anims/deitar_m20.json",
+ "quadros": 8,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  400,
+  160,
+  200,
+  180,
+  500,
+  220,
+  260,
+  1000
+ ],
+ "loop": false,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "8 de 8",
+ "titulo": "Deitar",
+ "status": "sem-avaliacao",
+ "motivo": "Parada até deitada dormindo, 8 quadros.",
+ "onde_fica_a_fonte": "sprites/madrugada/dormindo/rig/deitar_m20/"
+}

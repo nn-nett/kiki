@@ -1,0 +1,19 @@
+# Kiara 32 — cabeça do coçar a orelha (m20): a m20far_cabeca_tras com o olho meio fechado (pálpebra G na linha de
+# cima do olho, como o olho_meio do piscar, espelhado) — cara de alívio enquanto a pata coça
+# @anchor 6,13
+# @role cabeca
+................
+................
+....XX.......XKX
+....XDX.....XttX
+....XttX..KKXttX
+....KKKKKKKKtttK
+....KXKKKKKXttK.
+...XKKKKKKKKttX.
+...GKKGGGKKKKK..
+...KKKXGGGKKKK..
+..XXWWXeEGKKKX..
+.XXWWWGKDtKKKX..
+.XXWWWWGttXKKX..
+..KKKGtttXKKKX..
+...GGGtttXKKKX..

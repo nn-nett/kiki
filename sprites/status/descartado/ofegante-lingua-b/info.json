@@ -1,0 +1,21 @@
+{
+ "receita": "sprites/anims/ofegante_B.json",
+ "quadros": 2,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  130,
+  130
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "2 de 2",
+ "titulo": "Ofegante, língua B",
+ "status": "descartado",
+ "motivo": "Substituído: ficou a língua A."
+}

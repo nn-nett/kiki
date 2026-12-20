@@ -1,0 +1,25 @@
+{
+ "receita": "sprites/anims/sentada_levantar_m20.json",
+ "quadros": 5,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  250,
+  90,
+  90,
+  90,
+  300
+ ],
+ "loop": false,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "5 de 5",
+ "titulo": "Levantar da sentada",
+ "status": "sem-avaliacao",
+ "motivo": "O sentar ao contrário.",
+ "onde_fica_a_fonte": "sprites/madrugada/sentada/rig/sentada_levantar_m20/"
+}

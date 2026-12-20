@@ -1,0 +1,29 @@
+{
+ "receita": "sprites/anims/espreguicar_m20.json",
+ "quadros": 9,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  400,
+  110,
+  110,
+  110,
+  1100,
+  110,
+  110,
+  110,
+  400
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "9 de 9",
+ "titulo": "Espreguiçar",
+ "status": "em-andamento",
+ "motivo": "Aprovado, menos o último quadro: o fim tem que ser a posição mais espreguiçada (frente esticada, peito baixo, bumbum alto).",
+ "onde_fica_a_fonte": "sprites/anims/espreguicar_m20.json"
+}

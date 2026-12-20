@@ -1,0 +1,30 @@
+{
+  "name": "abanar_pe_meio_m20",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "abanar_pe_meio_m20_0.png",
+      "duration": 45,
+      "airborne": false
+    },
+    {
+      "file": "abanar_pe_meio_m20_1.png",
+      "duration": 40,
+      "airborne": false
+    },
+    {
+      "file": "abanar_pe_meio_m20_2.png",
+      "duration": 45,
+      "airborne": false
+    },
+    {
+      "file": "abanar_pe_meio_m20_3.png",
+      "duration": 40,
+      "airborne": false
+    }
+  ]
+}

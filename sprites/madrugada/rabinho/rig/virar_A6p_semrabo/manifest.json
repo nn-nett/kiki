@@ -1,0 +1,80 @@
+{
+  "name": "virar_A6p_semrabo",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "virar_A6p_semrabo_0.png",
+      "duration": 300,
+      "airborne": false
+    },
+    {
+      "file": "virar_A6p_semrabo_1.png",
+      "duration": 110,
+      "airborne": false
+    },
+    {
+      "file": "virar_A6p_semrabo_2.png",
+      "duration": 90,
+      "airborne": false
+    },
+    {
+      "file": "virar_A6p_semrabo_3.png",
+      "duration": 150,
+      "airborne": false
+    },
+    {
+      "file": "virar_A6p_semrabo_4.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "virar_A6p_semrabo_5.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "virar_A6p_semrabo_6.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "virar_A6p_semrabo_7.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "virar_A6p_semrabo_8.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "virar_A6p_semrabo_9.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "virar_A6p_semrabo_10.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "virar_A6p_semrabo_11.png",
+      "duration": 160,
+      "airborne": false
+    },
+    {
+      "file": "virar_A6p_semrabo_12.png",
+      "duration": 110,
+      "airborne": false
+    },
+    {
+      "file": "virar_A6p_semrabo_13.png",
+      "duration": 400,
+      "airborne": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+ "receita": "sprites/anims/andando_m20.json",
+ "quadros": 6,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  100,
+  100,
+  100,
+  100,
+  100,
+  100
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo",
+  "rabo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "6 de 6",
+ "titulo": "Andando com rabinho em pé",
+ "status": "em-andamento",
+ "motivo": "Falta você confirmar se é o \"rabo em pé pra trás\" que você gostou.",
+ "onde_fica_a_fonte": "sprites/madrugada/rabinho/rig/andando_m20/"
+}

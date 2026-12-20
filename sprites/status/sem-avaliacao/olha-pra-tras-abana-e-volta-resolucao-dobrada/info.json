@@ -1,0 +1,41 @@
+{
+ "quadros": 25,
+ "canvas": [
+  64,
+  64
+ ],
+ "tempos_ms": [
+  300,
+  110,
+  90,
+  45,
+  45,
+  45,
+  45,
+  45,
+  45,
+  45,
+  45,
+  45,
+  45,
+  45,
+  45,
+  45,
+  45,
+  45,
+  45,
+  45,
+  45,
+  45,
+  45,
+  110,
+  400
+ ],
+ "pecas": [
+  "quadro inteiro"
+ ],
+ "titulo": "Olha pra trás, abana e volta (resolução dobrada)",
+ "status": "sem-avaliacao",
+ "motivo": "Toquinho girando na base, em 64x64.",
+ "onde_fica_a_fonte": "sprites/madrugada/rabinho/2x/olhar_tras_abanar_2x/"
+}

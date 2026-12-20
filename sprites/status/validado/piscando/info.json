@@ -1,0 +1,24 @@
+{
+ "receita": "sprites/anims/piscar.json",
+ "quadros": 4,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  1500,
+  60,
+  110,
+  60
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "4 de 4",
+ "titulo": "Piscando",
+ "status": "validado",
+ "motivo": "Aprovado em 15/10. O olho fechado é um remendo que cai por cima de qualquer cabeça.",
+ "onde_fica_a_fonte": "sprites/final/frames/piscando/"
+}

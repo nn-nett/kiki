@@ -1,0 +1,26 @@
+{
+ "receita": "sprites/anims/olhar_tras_pata.json",
+ "quadros": 6,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  300,
+  110,
+  90,
+  900,
+  110,
+  400
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "6 de 6",
+ "titulo": "Olhar pra trás com a patinha",
+ "status": "validado",
+ "motivo": "Aprovado em 19/12 (\"tá perfeito\"), já em sprites/final.",
+ "onde_fica_a_fonte": "sprites/final/frames/olhar_tras/"
+}

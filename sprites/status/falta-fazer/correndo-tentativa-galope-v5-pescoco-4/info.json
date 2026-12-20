@@ -1,0 +1,25 @@
+{
+ "receita": "sprites/anims/galope_v5_pescoco4.json",
+ "quadros": 6,
+ "canvas": [
+  44,
+  32
+ ],
+ "tempos_ms": [
+  70,
+  70,
+  70,
+  70,
+  70,
+  70
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "6 de 6",
+ "titulo": "Correndo, tentativa: Galope v5, pescoço +4",
+ "status": "falta-fazer",
+ "motivo": "Feito à mão; o correndo feito à mão ficou ruim (você, 20/12). Serve de referência pro novo."
+}

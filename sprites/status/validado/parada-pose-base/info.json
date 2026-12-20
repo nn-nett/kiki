@@ -1,0 +1,20 @@
+{
+ "receita": "sprites/anims/stand.json",
+ "quadros": 1,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  500
+ ],
+ "loop": true,
+ "pecas": [
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "1 de 1",
+ "titulo": "Parada (pose base)",
+ "status": "validado",
+ "motivo": "Pose base aprovada, já no app.",
+ "onde_fica_a_fonte": "sprites/final/frames/parada/"
+}

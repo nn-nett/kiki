@@ -1,0 +1,75 @@
+{
+  "name": "abanar_semrabo",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "abanar_semrabo_0.png",
+      "duration": 400,
+      "airborne": false
+    },
+    {
+      "file": "abanar_semrabo_1.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "abanar_semrabo_2.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "abanar_semrabo_3.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "abanar_semrabo_4.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "abanar_semrabo_5.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "abanar_semrabo_6.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "abanar_semrabo_7.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "abanar_semrabo_8.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "abanar_semrabo_9.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "abanar_semrabo_10.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "abanar_semrabo_11.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "abanar_semrabo_12.png",
+      "duration": 600,
+      "airborne": false
+    }
+  ]
+}

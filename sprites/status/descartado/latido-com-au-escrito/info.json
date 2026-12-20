@@ -1,0 +1,27 @@
+{
+ "receita": "sprites/anims/latir_fx.json",
+ "quadros": 7,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  300,
+  90,
+  170,
+  100,
+  90,
+  170,
+  100
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo",
+  "objeto"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "7 de 7",
+ "titulo": "Latido com \"AU!\" escrito",
+ "status": "descartado",
+ "motivo": "Substituído: ficou o com tranco."
+}

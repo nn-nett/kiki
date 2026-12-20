@@ -1,0 +1,6 @@
+# rabinho m20 (madrugada 20/12): em pé (parada e olhar pra trás), igual ao rabo_cima aprovado
+# @anchor 1,2
+# @role rabo
+.XK.
+.XK.
+.KK.

@@ -1,0 +1,22 @@
+{
+ "receita": "sprites/anims/walk.json",
+ "quadros": 4,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  130,
+  130,
+  130,
+  130
+ ],
+ "loop": true,
+ "pecas": [
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "4 de 4",
+ "titulo": "Andar só com as patinhas",
+ "status": "descartado",
+ "motivo": "Substituído: reprovado."
+}

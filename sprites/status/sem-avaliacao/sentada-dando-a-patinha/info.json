@@ -1,0 +1,25 @@
+{
+ "receita": "sprites/anims/sentada_patinha_m20.json",
+ "quadros": 5,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  600,
+  110,
+  900,
+  110,
+  600
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "5 de 5",
+ "titulo": "Sentada dando a patinha",
+ "status": "sem-avaliacao",
+ "motivo": "A pata da frente sobe e estica.",
+ "onde_fica_a_fonte": "sprites/madrugada/sentada/rig/sentada_patinha_m20/"
+}

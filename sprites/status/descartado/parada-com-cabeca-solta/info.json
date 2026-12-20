@@ -1,0 +1,20 @@
+{
+ "receita": "sprites/anims/stand_head.json",
+ "quadros": 1,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  500
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "1 de 1",
+ "titulo": "Parada com cabeça solta",
+ "status": "descartado",
+ "motivo": "Substituído: é a parada, só montada em peças."
+}

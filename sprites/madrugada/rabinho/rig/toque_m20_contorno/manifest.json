@@ -1,0 +1,75 @@
+{
+  "name": "toque_m20_contorno",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "toque_m20_contorno_0.png",
+      "duration": 250,
+      "airborne": false
+    },
+    {
+      "file": "toque_m20_contorno_1.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "toque_m20_contorno_2.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "toque_m20_contorno_3.png",
+      "duration": 60,
+      "airborne": true
+    },
+    {
+      "file": "toque_m20_contorno_4.png",
+      "duration": 60,
+      "airborne": true
+    },
+    {
+      "file": "toque_m20_contorno_5.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "toque_m20_contorno_6.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "toque_m20_contorno_7.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "toque_m20_contorno_8.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "toque_m20_contorno_9.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "toque_m20_contorno_10.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "toque_m20_contorno_11.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "toque_m20_contorno_12.png",
+      "duration": 500,
+      "airborne": false
+    }
+  ]
+}

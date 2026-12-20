@@ -1,0 +1,28 @@
+{
+ "receita": "sprites/anims/olhar_voce.json",
+ "quadros": 9,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  300,
+  100,
+  1500,
+  60,
+  110,
+  60,
+  500,
+  100,
+  300
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "9 de 9",
+ "titulo": "Olhar pra você, rodada 4",
+ "status": "descartado",
+ "motivo": "Substituído: rodada antiga."
+}

@@ -1,0 +1,27 @@
+{
+ "receita": "sprites/anims/andando_rabo_fixo_m20.json",
+ "quadros": 6,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  100,
+  100,
+  100,
+  100,
+  100,
+  100
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo",
+  "rabo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "6 de 6",
+ "titulo": "Andando com o rabinho parado",
+ "status": "sem-avaliacao",
+ "motivo": "O toquinho não acompanha o balanço do corpo.",
+ "onde_fica_a_fonte": "sprites/madrugada/rabinho/rig/andando_rabo_fixo_m20/"
+}

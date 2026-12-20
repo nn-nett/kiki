@@ -1,0 +1,50 @@
+{
+  "name": "sentada_cabeca_m20_esquerda",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "sentada_cabeca_m20_esquerda_0.png",
+      "duration": 600,
+      "airborne": false
+    },
+    {
+      "file": "sentada_cabeca_m20_esquerda_1.png",
+      "duration": 600,
+      "airborne": false
+    },
+    {
+      "file": "sentada_cabeca_m20_esquerda_0.png",
+      "duration": 600,
+      "airborne": false
+    },
+    {
+      "file": "sentada_cabeca_m20_esquerda_1.png",
+      "duration": 600,
+      "airborne": false
+    },
+    {
+      "file": "sentada_cabeca_m20_esquerda_2.png",
+      "duration": 600,
+      "airborne": false
+    },
+    {
+      "file": "sentada_cabeca_m20_esquerda_3.png",
+      "duration": 600,
+      "airborne": false
+    },
+    {
+      "file": "sentada_cabeca_m20_esquerda_2.png",
+      "duration": 600,
+      "airborne": false
+    },
+    {
+      "file": "sentada_cabeca_m20_esquerda_3.png",
+      "duration": 600,
+      "airborne": false
+    }
+  ]
+}

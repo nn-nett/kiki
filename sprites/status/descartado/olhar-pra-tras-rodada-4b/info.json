@@ -1,0 +1,25 @@
+{
+ "receita": "sprites/anims/virar_A4b.json",
+ "quadros": 6,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  300,
+  100,
+  110,
+  700,
+  100,
+  100
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "6 de 6",
+ "titulo": "Olhar pra trás, rodada 4b",
+ "status": "descartado",
+ "motivo": "Substituído: rodada antiga."
+}

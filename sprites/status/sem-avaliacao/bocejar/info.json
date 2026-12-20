@@ -1,0 +1,28 @@
+{
+ "receita": "sprites/anims/bocejar_m20.json",
+ "quadros": 8,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  400,
+  140,
+  140,
+  160,
+  900,
+  160,
+  120,
+  400
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "8 de 8",
+ "titulo": "Bocejar",
+ "status": "sem-avaliacao",
+ "motivo": "Só troca a cabeça; cai por cima de qualquer corpo.",
+ "onde_fica_a_fonte": "sprites/madrugada/espreguicar/rig/bocejar_m20/"
+}

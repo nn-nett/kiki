@@ -1,0 +1,34 @@
+{
+ "receita": "sprites/anims/toque_m20.json",
+ "quadros": 13,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  250,
+  70,
+  50,
+  60,
+  60,
+  60,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  500
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo",
+  "rabo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "13 de 13",
+ "titulo": "Reação ao toque",
+ "status": "sem-avaliacao",
+ "motivo": "Agacha, pulinho de 1 px, pousa e abana.",
+ "onde_fica_a_fonte": "sprites/madrugada/rabinho/rig/toque_m20/"
+}

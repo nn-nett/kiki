@@ -1,0 +1,22 @@
+{
+ "receita": "sprites/anims/sentada_m20.json",
+ "quadros": 2,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  600,
+  600
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "2 de 2",
+ "titulo": "Sentada respirando",
+ "status": "sem-avaliacao",
+ "motivo": "Respiração bem sutil, só a quina do peito.",
+ "onde_fica_a_fonte": "sprites/madrugada/sentada/rig/sentada_m20/"
+}

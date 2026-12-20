@@ -1,0 +1,53 @@
+{
+ "receita": "sprites/anims/farejar_m20.json",
+ "quadros": 33,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  400,
+  70,
+  60,
+  50,
+  50,
+  45,
+  45,
+  45,
+  45,
+  50,
+  55,
+  60,
+  180,
+  70,
+  90,
+  70,
+  90,
+  70,
+  90,
+  70,
+  260,
+  50,
+  45,
+  40,
+  40,
+  40,
+  40,
+  40,
+  40,
+  40,
+  50,
+  60,
+  500
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "33 de 33",
+ "titulo": "Farejar o chão, parada",
+ "status": "sem-avaliacao",
+ "motivo": "A cabeça desce até o chão, fareja 4 vezes e volta.",
+ "onde_fica_a_fonte": "sprites/madrugada/farejar/rig/farejar_m20/"
+}

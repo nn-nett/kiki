@@ -1,0 +1,51 @@
+{
+ "receita": "sprites/anims/cocar_orelha_m20.json",
+ "quadros": 31,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  400,
+  90,
+  80,
+  70,
+  70,
+  70,
+  70,
+  120,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  250,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  500
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "10 de 31",
+ "titulo": "Coçar a orelha (em pé)",
+ "status": "sem-avaliacao",
+ "motivo": "Em 3 patas, porque não havia sentada aprovada.",
+ "onde_fica_a_fonte": "sprites/madrugada/farejar/rig/cocar_orelha_m20/"
+}
