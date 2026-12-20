@@ -20,6 +20,7 @@ Todas as animações em 32x32, em 4 versões (normal, `_esquerda`, `_contorno` p
 | `piscando` + remendo do olho (cai por cima de qualquer animação) | `anims/piscar.json` | "ofegante e piscada validados" (15/10) |
 | `ofegante` parada (língua A) | `anims/ofegante.json` | validado em 15/10; **em revisão**, ver abaixo |
 | `andando_ofegante` (composição: passo 100 ms + boca 130 ms, sem sincronizar) | composição em `aprovadas.json` | "andando tá ok, perfeito" (15/10) |
+| `olhar_tras` (olhar pra trás com a patinha, 6 quadros) | `anims/olhar_tras_pata.json` | "tá perfeito" (19/12) |
 
 Também validado (decisões que valem pra tudo):
 - Tamanho único **32x32** ("só 32"); o 64, o 16 e o 8 saíram.
@@ -33,13 +34,12 @@ Pronto a pedido do dono (estrutura, conferido pixel a pixel contra os 80 frames 
   latindo). Ficam em `sprites/final/camadas/` e na chave `camadas` do JSON.
 - **Taskbar em cima da tela**: é como ele usa. Ela pisa na borda de baixo da taskbar.
 
-## ✅ Aprovado em 19/12/2026 (salvo, ainda fora de `sprites/final/`)
+## ✅ Aprovado em 19/12/2026
 
 O dono aprovou vendo, numa chamada. Ainda não passou pelo `export_final.py` nem entrou em `aprovadas.json`.
 
-- **Olhar pra trás com a patinha** (`anims/olhar_tras_pata.json`, peças novas `head_tras_relax` e
-  `legs_olhar_tras_pata` em `parts/32/`): a cabeça vai por cima do ombro, em perfil, e a pata da frente sobe e
-  encolhe pro lado em que ela olha. "Tá perfeito." Substitui o `virar_A5` da rodada 5.
+- **Olhar pra trás com a patinha**: já entrou em `sprites/final/` como `olhar_tras` (20/12), ver a tabela acima.
+  Substitui o `virar_A5` da rodada 5.
 - **Respiração ofegante em resolução dobrada** (`parts/32x2/ofegante_M2x/`, 64x64, 2 frames de 130 ms): parte da
   M; a barriga desce meio pixel até a patinha de trás e o peito abre só meio pixel.
   **Atenção:** o projeto é "só 32". Falta decidir com o dono como a resolução dobrada entra no app e no export.

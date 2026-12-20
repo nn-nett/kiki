@@ -1065,11 +1065,327 @@
       "step_px": 0,
       "airborne_frames": []
     },
-    "ofegante": {
+    "olhar_tras": {
       "loop": true,
       "frames": [
         {
           "x": 2304,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 300,
+          "olho": [
+            22,
+            9
+          ],
+          "boca": null
+        },
+        {
+          "x": 2336,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 110,
+          "olho": [
+            22,
+            10
+          ],
+          "boca": null
+        },
+        {
+          "x": 2368,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 90,
+          "olho": [
+            20,
+            12
+          ],
+          "boca": null
+        },
+        {
+          "x": 2400,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 900,
+          "olho": [
+            21,
+            11
+          ],
+          "boca": null
+        },
+        {
+          "x": 2432,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 110,
+          "olho": [
+            22,
+            10
+          ],
+          "boca": null
+        },
+        {
+          "x": 2464,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 400,
+          "olho": [
+            22,
+            9
+          ],
+          "boca": null
+        }
+      ],
+      "step_px": 0,
+      "airborne_frames": []
+    },
+    "olhar_tras_esquerda": {
+      "loop": true,
+      "frames": [
+        {
+          "x": 2496,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 300,
+          "olho": [
+            6,
+            9
+          ],
+          "boca": null
+        },
+        {
+          "x": 2528,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 110,
+          "olho": [
+            6,
+            10
+          ],
+          "boca": null
+        },
+        {
+          "x": 2560,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 90,
+          "olho": [
+            8,
+            12
+          ],
+          "boca": null
+        },
+        {
+          "x": 2592,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 900,
+          "olho": [
+            7,
+            11
+          ],
+          "boca": null
+        },
+        {
+          "x": 2624,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 110,
+          "olho": [
+            6,
+            10
+          ],
+          "boca": null
+        },
+        {
+          "x": 2656,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 400,
+          "olho": [
+            6,
+            9
+          ],
+          "boca": null
+        }
+      ],
+      "step_px": 0,
+      "airborne_frames": []
+    },
+    "olhar_tras_contorno": {
+      "loop": true,
+      "frames": [
+        {
+          "x": 2688,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 300,
+          "olho": [
+            22,
+            9
+          ],
+          "boca": null
+        },
+        {
+          "x": 2720,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 110,
+          "olho": [
+            22,
+            10
+          ],
+          "boca": null
+        },
+        {
+          "x": 2752,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 90,
+          "olho": [
+            20,
+            12
+          ],
+          "boca": null
+        },
+        {
+          "x": 2784,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 900,
+          "olho": [
+            21,
+            11
+          ],
+          "boca": null
+        },
+        {
+          "x": 2816,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 110,
+          "olho": [
+            22,
+            10
+          ],
+          "boca": null
+        },
+        {
+          "x": 2848,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 400,
+          "olho": [
+            22,
+            9
+          ],
+          "boca": null
+        }
+      ],
+      "step_px": 0,
+      "airborne_frames": []
+    },
+    "olhar_tras_contorno_esquerda": {
+      "loop": true,
+      "frames": [
+        {
+          "x": 2880,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 300,
+          "olho": [
+            6,
+            9
+          ],
+          "boca": null
+        },
+        {
+          "x": 2912,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 110,
+          "olho": [
+            6,
+            10
+          ],
+          "boca": null
+        },
+        {
+          "x": 2944,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 90,
+          "olho": [
+            8,
+            12
+          ],
+          "boca": null
+        },
+        {
+          "x": 2976,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 900,
+          "olho": [
+            7,
+            11
+          ],
+          "boca": null
+        },
+        {
+          "x": 3008,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 110,
+          "olho": [
+            6,
+            10
+          ],
+          "boca": null
+        },
+        {
+          "x": 3040,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "duration_ms": 400,
+          "olho": [
+            6,
+            9
+          ],
+          "boca": null
+        }
+      ],
+      "step_px": 0,
+      "airborne_frames": []
+    },
+    "ofegante": {
+      "loop": true,
+      "frames": [
+        {
+          "x": 3072,
           "y": 0,
           "w": 32,
           "h": 32,
@@ -1081,7 +1397,7 @@
           "boca": null
         },
         {
-          "x": 2336,
+          "x": 3104,
           "y": 0,
           "w": 32,
           "h": 32,
@@ -1100,7 +1416,7 @@
       "loop": true,
       "frames": [
         {
-          "x": 2368,
+          "x": 3136,
           "y": 0,
           "w": 32,
           "h": 32,
@@ -1112,7 +1428,7 @@
           "boca": null
         },
         {
-          "x": 2400,
+          "x": 3168,
           "y": 0,
           "w": 32,
           "h": 32,
@@ -1131,7 +1447,7 @@
       "loop": true,
       "frames": [
         {
-          "x": 2432,
+          "x": 3200,
           "y": 0,
           "w": 32,
           "h": 32,
@@ -1143,7 +1459,7 @@
           "boca": null
         },
         {
-          "x": 2464,
+          "x": 3232,
           "y": 0,
           "w": 32,
           "h": 32,
@@ -1162,7 +1478,7 @@
       "loop": true,
       "frames": [
         {
-          "x": 2496,
+          "x": 3264,
           "y": 0,
           "w": 32,
           "h": 32,
@@ -1174,7 +1490,7 @@
           "boca": null
         },
         {
-          "x": 2528,
+          "x": 3296,
           "y": 0,
           "w": 32,
           "h": 32,
@@ -1505,6 +1821,90 @@
           }
         ]
       },
+      "olhar_tras": {
+        "loop": true,
+        "step_px": 0,
+        "frames": [
+          {
+            "img": "camadas/corpo/olhar_tras_0.png",
+            "duration_ms": 300,
+            "pescoco": [
+              20,
+              14
+            ],
+            "cabeca": "head",
+            "cabeca_off": [
+              0,
+              0
+            ]
+          },
+          {
+            "img": "camadas/corpo/olhar_tras_1.png",
+            "duration_ms": 110,
+            "pescoco": [
+              20,
+              14
+            ],
+            "cabeca": "head",
+            "cabeca_off": [
+              0,
+              1
+            ]
+          },
+          {
+            "img": "camadas/corpo/olhar_tras_2.png",
+            "duration_ms": 90,
+            "pescoco": [
+              20,
+              14
+            ],
+            "cabeca": "head_tras_relax",
+            "cabeca_off": [
+              -1,
+              2
+            ]
+          },
+          {
+            "img": "camadas/corpo/olhar_tras_3.png",
+            "duration_ms": 900,
+            "pescoco": [
+              20,
+              14
+            ],
+            "cabeca": "head_tras_relax",
+            "cabeca_off": [
+              0,
+              1
+            ]
+          },
+          {
+            "img": "camadas/corpo/olhar_tras_4.png",
+            "duration_ms": 110,
+            "pescoco": [
+              20,
+              14
+            ],
+            "cabeca": "head",
+            "cabeca_off": [
+              0,
+              1
+            ]
+          },
+          {
+            "img": "camadas/corpo/olhar_tras_5.png",
+            "duration_ms": 400,
+            "pescoco": [
+              20,
+              14
+            ],
+            "cabeca": "head",
+            "cabeca_off": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
       "ofegante": {
         "loop": true,
         "step_px": 0,
@@ -1593,6 +1993,14 @@
           6,
           9
         ]
+      },
+      "head_tras_relax": {
+        "img": "camadas/cabeca/head_tras_relax.png",
+        "ancora": [
+          6,
+          13
+        ],
+        "olho": null
       }
     },
     "expressoes_cabeca": {

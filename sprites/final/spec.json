@@ -257,6 +257,82 @@
       ],
       "loop": true
     },
+    "olhar_tras": {
+      "frames": [
+        "frames/olhar_tras/olhar_tras_0.png",
+        "frames/olhar_tras/olhar_tras_1.png",
+        "frames/olhar_tras/olhar_tras_2.png",
+        "frames/olhar_tras/olhar_tras_3.png",
+        "frames/olhar_tras/olhar_tras_4.png",
+        "frames/olhar_tras/olhar_tras_5.png"
+      ],
+      "durations": [
+        300,
+        110,
+        90,
+        900,
+        110,
+        400
+      ],
+      "loop": true
+    },
+    "olhar_tras_esquerda": {
+      "frames": [
+        "frames/olhar_tras/olhar_tras_esquerda_0.png",
+        "frames/olhar_tras/olhar_tras_esquerda_1.png",
+        "frames/olhar_tras/olhar_tras_esquerda_2.png",
+        "frames/olhar_tras/olhar_tras_esquerda_3.png",
+        "frames/olhar_tras/olhar_tras_esquerda_4.png",
+        "frames/olhar_tras/olhar_tras_esquerda_5.png"
+      ],
+      "durations": [
+        300,
+        110,
+        90,
+        900,
+        110,
+        400
+      ],
+      "loop": true
+    },
+    "olhar_tras_contorno": {
+      "frames": [
+        "frames/olhar_tras/olhar_tras_contorno_0.png",
+        "frames/olhar_tras/olhar_tras_contorno_1.png",
+        "frames/olhar_tras/olhar_tras_contorno_2.png",
+        "frames/olhar_tras/olhar_tras_contorno_3.png",
+        "frames/olhar_tras/olhar_tras_contorno_4.png",
+        "frames/olhar_tras/olhar_tras_contorno_5.png"
+      ],
+      "durations": [
+        300,
+        110,
+        90,
+        900,
+        110,
+        400
+      ],
+      "loop": true
+    },
+    "olhar_tras_contorno_esquerda": {
+      "frames": [
+        "frames/olhar_tras/olhar_tras_contorno_esquerda_0.png",
+        "frames/olhar_tras/olhar_tras_contorno_esquerda_1.png",
+        "frames/olhar_tras/olhar_tras_contorno_esquerda_2.png",
+        "frames/olhar_tras/olhar_tras_contorno_esquerda_3.png",
+        "frames/olhar_tras/olhar_tras_contorno_esquerda_4.png",
+        "frames/olhar_tras/olhar_tras_contorno_esquerda_5.png"
+      ],
+      "durations": [
+        300,
+        110,
+        90,
+        900,
+        110,
+        400
+      ],
+      "loop": true
+    },
     "ofegante": {
       "frames": [
         "frames/ofegante/ofegante_0.png",
