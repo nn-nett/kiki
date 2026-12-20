@@ -1,0 +1,35 @@
+{
+  "name": "sentada_levantar_m20",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "file": "sentada_levantar_m20_0.png",
+      "duration": 250,
+      "airborne": false
+    },
+    {
+      "file": "sentada_levantar_m20_1.png",
+      "duration": 90,
+      "airborne": false
+    },
+    {
+      "file": "sentada_levantar_m20_2.png",
+      "duration": 90,
+      "airborne": false
+    },
+    {
+      "file": "sentada_levantar_m20_3.png",
+      "duration": 90,
+      "airborne": false
+    },
+    {
+      "file": "sentada_levantar_m20_4.png",
+      "duration": 300,
+      "airborne": false
+    }
+  ]
+}

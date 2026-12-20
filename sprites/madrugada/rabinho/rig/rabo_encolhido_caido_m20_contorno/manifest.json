@@ -1,0 +1,15 @@
+{
+  "name": "rabo_encolhido_caido_m20_contorno",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "rabo_encolhido_caido_m20_contorno_0.png",
+      "duration": 800,
+      "airborne": false
+    }
+  ]
+}

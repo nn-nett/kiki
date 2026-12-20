@@ -1,0 +1,96 @@
+{
+ "name": "abanar_semrabo",
+ "canvas": [
+  32,
+  32
+ ],
+ "loop": true,
+ "frames": [
+  {
+   "duration": 400,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_base",
+     "at": [
+      0,
+      19
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_semrabo",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "attach": "torso.pescoco"
+    }
+   ]
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {}
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {}
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {}
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {}
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {}
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {}
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {}
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {}
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {}
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {}
+  },
+  {
+   "base": 0,
+   "duration": 70,
+   "set": {}
+  },
+  {
+   "base": 0,
+   "duration": 600,
+   "set": {}
+  }
+ ]
+}

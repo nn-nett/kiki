@@ -1,0 +1,86 @@
+{
+ "name": "dormir_D_resp3_m20",
+ "canvas": [
+  44,
+  32
+ ],
+ "loop": true,
+ "variants": {
+  "contorno": [
+   {
+    "filter": "outline",
+    "opts": {
+     "color": "G"
+    }
+   }
+  ],
+  "esquerda": [
+   "mirror"
+  ]
+ },
+ "frames": [
+  {
+   "duration": 1200,
+   "parts": [
+    {
+     "id": "travesseiro",
+     "part": "travesseiro",
+     "at": [
+      16,
+      24
+     ]
+    },
+    {
+     "id": "corpo",
+     "part": "dormir_D",
+     "at": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 900,
+   "parts": [
+    {
+     "id": "travesseiro",
+     "part": "travesseiro",
+     "at": [
+      16,
+      24
+     ]
+    },
+    {
+     "id": "corpo",
+     "part": "m20dorm_D_cheio",
+     "at": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 1000,
+   "parts": [
+    {
+     "id": "travesseiro",
+     "part": "travesseiro",
+     "at": [
+      16,
+      24
+     ]
+    },
+    {
+     "id": "corpo",
+     "part": "m20dorm_D_meio",
+     "at": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

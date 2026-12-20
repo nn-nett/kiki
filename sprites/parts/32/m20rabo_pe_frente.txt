@@ -1,0 +1,6 @@
+# rabinho m20 (madrugada 20/12): em pé, ponta 1 px pra frente (abanar)
+# @anchor 1,2
+# @role rabo
+..XK
+.XK.
+.KK.

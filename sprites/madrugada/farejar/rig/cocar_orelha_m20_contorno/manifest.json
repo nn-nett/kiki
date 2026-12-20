@@ -1,0 +1,165 @@
+{
+  "name": "cocar_orelha_m20_contorno",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "cocar_orelha_m20_contorno_0.png",
+      "duration": 400,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_1.png",
+      "duration": 90,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_2.png",
+      "duration": 80,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_3.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_4.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_5.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_6.png",
+      "duration": 70,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_7.png",
+      "duration": 120,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_8.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_9.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_10.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_11.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_12.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_13.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_14.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_15.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_16.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_17.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_18.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_19.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_20.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_21.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_22.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_23.png",
+      "duration": 250,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_24.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_25.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_26.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_27.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_28.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_29.png",
+      "duration": 60,
+      "airborne": false
+    },
+    {
+      "file": "cocar_orelha_m20_contorno_30.png",
+      "duration": 500,
+      "airborne": false
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "levantar_m20_contorno",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "file": "levantar_m20_contorno_0.png",
+      "duration": 600,
+      "airborne": false
+    },
+    {
+      "file": "levantar_m20_contorno_1.png",
+      "duration": 220,
+      "airborne": false
+    },
+    {
+      "file": "levantar_m20_contorno_2.png",
+      "duration": 200,
+      "airborne": false
+    },
+    {
+      "file": "levantar_m20_contorno_3.png",
+      "duration": 400,
+      "airborne": false
+    },
+    {
+      "file": "levantar_m20_contorno_4.png",
+      "duration": 160,
+      "airborne": false
+    },
+    {
+      "file": "levantar_m20_contorno_5.png",
+      "duration": 180,
+      "airborne": false
+    },
+    {
+      "file": "levantar_m20_contorno_6.png",
+      "duration": 160,
+      "airborne": false
+    },
+    {
+      "file": "levantar_m20_contorno_7.png",
+      "duration": 500,
+      "airborne": false
+    }
+  ]
+}

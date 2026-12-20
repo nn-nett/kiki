@@ -1,0 +1,73 @@
+{
+ "name": "rabo_encolhido_coluna_m20",
+ "canvas": [
+  32,
+  32
+ ],
+ "loop": true,
+ "variants": {
+  "contorno": [
+   {
+    "filter": "outline",
+    "opts": {
+     "color": "G"
+    }
+   }
+  ],
+  "esquerda": [
+   "mirror"
+  ]
+ },
+ "frames": [
+  {
+   "duration": 800,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_base",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_coluna",
+     "at": [
+      3,
+      15
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

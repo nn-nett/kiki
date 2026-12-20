@@ -1,0 +1,40 @@
+{
+  "name": "galope_suave_m20_contorno",
+  "canvas": [
+    36,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "galope_suave_m20_contorno_0.png",
+      "duration": 75,
+      "airborne": false
+    },
+    {
+      "file": "galope_suave_m20_contorno_1.png",
+      "duration": 75,
+      "airborne": false
+    },
+    {
+      "file": "galope_suave_m20_contorno_2.png",
+      "duration": 75,
+      "airborne": true
+    },
+    {
+      "file": "galope_suave_m20_contorno_3.png",
+      "duration": 75,
+      "airborne": false
+    },
+    {
+      "file": "galope_suave_m20_contorno_4.png",
+      "duration": 75,
+      "airborne": false
+    },
+    {
+      "file": "galope_suave_m20_contorno_5.png",
+      "duration": 75,
+      "airborne": true
+    }
+  ]
+}

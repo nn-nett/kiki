@@ -1,0 +1,193 @@
+{
+ "name": "deitar_m20",
+ "canvas": [
+  32,
+  32
+ ],
+ "loop": false,
+ "variants": {
+  "contorno": [
+   {
+    "filter": "outline",
+    "opts": {
+     "color": "G"
+    }
+   }
+  ],
+  "esquerda": [
+   "mirror"
+  ]
+ },
+ "frames": [
+  {
+   "duration": 400,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_base",
+     "at": [
+      0,
+      19
+     ]
+    },
+    {
+     "id": "upper",
+     "part": "upper",
+     "at": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 160,
+   "parts": [
+    {
+     "id": "corpo",
+     "part": "m20dorm_deitar_corpo1",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "at": [
+      20,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 200,
+   "parts": [
+    {
+     "id": "corpo",
+     "part": "m20dorm_deitar_corpo2",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "at": [
+      20,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 180,
+   "parts": [
+    {
+     "id": "corpo",
+     "part": "m20dorm_deitar_corpo3",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "at": [
+      20,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 500,
+   "parts": [
+    {
+     "id": "corpo",
+     "part": "m20dorm_deitar_corpo4",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "at": [
+      20,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 220,
+   "parts": [
+    {
+     "id": "corpo",
+     "part": "m20dorm_deitar_corpo4",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "at": [
+      20,
+      22
+     ]
+    },
+    {
+     "id": "olho",
+     "part": "olho_meio",
+     "attach": "head.olho"
+    }
+   ]
+  },
+  {
+   "duration": 260,
+   "parts": [
+    {
+     "id": "corpo",
+     "part": "m20dorm_deitar_corpo4",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "m20dorm_cabeca_sono",
+     "at": [
+      20,
+      25
+     ]
+    },
+    {
+     "id": "olho",
+     "part": "olho_meio",
+     "attach": "head.olho"
+    }
+   ]
+  },
+  {
+   "duration": 1000,
+   "parts": [
+    {
+     "id": "corpo",
+     "part": "dormir_A",
+     "at": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

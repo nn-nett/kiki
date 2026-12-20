@@ -1,0 +1,20 @@
+{
+  "name": "sentada_m20_esquerda",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "sentada_m20_esquerda_0.png",
+      "duration": 600,
+      "airborne": false
+    },
+    {
+      "file": "sentada_m20_esquerda_1.png",
+      "duration": 600,
+      "airborne": false
+    }
+  ]
+}

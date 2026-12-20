@@ -1,0 +1,125 @@
+{
+  "name": "olhar_tras_abanar_m20_esquerda",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_0.png",
+      "duration": 300,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_1.png",
+      "duration": 110,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_2.png",
+      "duration": 90,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_3.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_4.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_5.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_6.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_7.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_8.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_9.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_10.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_11.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_12.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_13.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_14.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_15.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_16.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_17.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_18.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_19.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_20.png",
+      "duration": 50,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_21.png",
+      "duration": 110,
+      "airborne": false
+    },
+    {
+      "file": "olhar_tras_abanar_m20_esquerda_22.png",
+      "duration": 400,
+      "airborne": false
+    }
+  ]
+}

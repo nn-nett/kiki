@@ -1,0 +1,30 @@
+{
+ "name": "salto_m20",
+ "canvas": [40, 32],
+ "loop": false,
+ "step_px": [0, 0, 0, 2, 3, 3, 0, 0],
+ "_nota": "Pulinho/salto (pra passar de um monitor pro outro). step_px aqui é POR QUADRO (px do sprite que a janela anda quando o quadro aparece; total 8). Nos quadros no chão o passo é 0, então nenhuma pata escorrega. Quadro 40x32: a parada fica nas colunas 0-31 e as 8 da direita ficam vazias. Começa e termina = parada.",
+ "variants": {
+  "contorno": [{"filter": "outline", "opts": {"color": "G"}}],
+  "esquerda": ["mirror"]
+ },
+ "frames": [
+  {"duration": 250, "parts": [
+   {"id": "legs", "part": "legs_base", "at": [0, 19]},
+   {"id": "torso", "part": "torso_semrabo", "at": [0, 0], "offset": [0, 0]},
+   {"id": "rabo", "part": "rabo_cima", "at": [3, 14]},
+   {"id": "head", "part": "head", "attach": "torso.pescoco", "offset": [0, 0]}
+  ]},
+  {"base": 0, "duration": 140, "set": {"torso": {"offset": [0, 1]}, "rabo": {"at": [3, 15]}}},
+  {"base": 0, "duration": 70, "set": {"legs": {"remove": true}, "rabo": {"remove": true},
+     "torso": {"part": "m20sac_salto_impulso", "offset": [0, 0]}, "head": {"part": "head_run", "offset": [0, 1]}}},
+  {"base": 0, "duration": 90, "airborne": true, "set": {"legs": {"remove": true}, "rabo": {"remove": true},
+     "torso": {"part": "m20sac_salto_ar", "offset": [1, 0]}, "head": {"part": "head_run", "offset": [0, 2]}}},
+  {"base": 0, "duration": 90, "airborne": true, "set": {"legs": {"remove": true}, "rabo": {"remove": true},
+     "torso": {"part": "m20sac_salto_desce", "offset": [1, 0]}, "head": {"part": "head_run", "offset": [0, 1]}}},
+  {"base": 0, "duration": 80, "set": {"legs": {"remove": true}, "rabo": {"remove": true},
+     "torso": {"part": "m20sac_salto_pouso", "offset": [0, 0]}, "head": {"part": "head", "offset": [0, 1]}}},
+  {"base": 0, "duration": 110, "set": {"torso": {"offset": [0, 1]}, "rabo": {"at": [3, 15]}}},
+  {"base": 0, "duration": 300}
+ ]
+}

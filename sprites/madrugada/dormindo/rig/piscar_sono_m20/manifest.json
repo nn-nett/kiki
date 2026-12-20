@@ -1,0 +1,50 @@
+{
+  "name": "piscar_sono_m20",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "piscar_sono_m20_0.png",
+      "duration": 1500,
+      "airborne": false
+    },
+    {
+      "file": "piscar_sono_m20_1.png",
+      "duration": 200,
+      "airborne": false
+    },
+    {
+      "file": "piscar_sono_m20_2.png",
+      "duration": 450,
+      "airborne": false
+    },
+    {
+      "file": "piscar_sono_m20_3.png",
+      "duration": 300,
+      "airborne": false
+    },
+    {
+      "file": "piscar_sono_m20_4.png",
+      "duration": 700,
+      "airborne": false
+    },
+    {
+      "file": "piscar_sono_m20_5.png",
+      "duration": 250,
+      "airborne": false
+    },
+    {
+      "file": "piscar_sono_m20_6.png",
+      "duration": 900,
+      "airborne": false
+    },
+    {
+      "file": "piscar_sono_m20_7.png",
+      "duration": 400,
+      "airborne": false
+    }
+  ]
+}

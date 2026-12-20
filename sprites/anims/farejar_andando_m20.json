@@ -1,0 +1,143 @@
+{
+ "name": "farejar_andando_m20",
+ "canvas": [
+  32,
+  32
+ ],
+ "loop": true,
+ "_comment": "Farejar andando (madrugada 20/12): o trote aprovado (walk_b, 6x100 ms, 1 px por quadro) com a cabe\u00e7a baixa encaixada no pesco\u00e7o (offset 2,8, a mesma da descida do farejar parado) e o focinho mexendo 1 px a cada quadro. Composi\u00e7\u00e3o: corpo do andando (pernas + tronco com o balan\u00e7o de 1 px) + cabe\u00e7a baixa; a cabe\u00e7a acompanha o balan\u00e7o do tronco.",
+ "variants": {
+  "contorno": [
+   {
+    "filter": "outline",
+    "opts": {
+     "color": "G"
+    }
+   }
+  ],
+  "esquerda": [
+   "mirror"
+  ]
+ },
+ "frames": [
+  {
+   "duration": 100,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_trotB0",
+     "at": [
+      0,
+      19
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "m20far_cabeca_baixa",
+     "attach": "torso.pescoco",
+     "offset": [
+      2,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "base": 0,
+   "set": {
+    "legs": {
+     "part": "legs_trotB1"
+    },
+    "torso": {
+     "offset": [
+      0,
+      1
+     ]
+    },
+    "head": {
+     "part": "m20far_cabeca_baixa_fareja"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "set": {
+    "legs": {
+     "part": "legs_trotB2"
+    },
+    "torso": {
+     "offset": [
+      0,
+      0
+     ]
+    },
+    "head": {
+     "part": "m20far_cabeca_baixa"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "set": {
+    "legs": {
+     "part": "legs_trotB3"
+    },
+    "torso": {
+     "offset": [
+      0,
+      0
+     ]
+    },
+    "head": {
+     "part": "m20far_cabeca_baixa_fareja"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "set": {
+    "legs": {
+     "part": "legs_trotB4"
+    },
+    "torso": {
+     "offset": [
+      0,
+      1
+     ]
+    },
+    "head": {
+     "part": "m20far_cabeca_baixa"
+    }
+   }
+  },
+  {
+   "base": 0,
+   "set": {
+    "legs": {
+     "part": "legs_trotB5"
+    },
+    "torso": {
+     "offset": [
+      0,
+      0
+     ]
+    },
+    "head": {
+     "part": "m20far_cabeca_baixa_fareja"
+    }
+   }
+  }
+ ]
+}

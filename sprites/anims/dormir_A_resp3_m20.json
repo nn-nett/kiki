@@ -1,0 +1,62 @@
+{
+ "name": "dormir_A_resp3_m20",
+ "canvas": [
+  32,
+  32
+ ],
+ "loop": true,
+ "variants": {
+  "contorno": [
+   {
+    "filter": "outline",
+    "opts": {
+     "color": "G"
+    }
+   }
+  ],
+  "esquerda": [
+   "mirror"
+  ]
+ },
+ "frames": [
+  {
+   "duration": 1200,
+   "parts": [
+    {
+     "id": "corpo",
+     "part": "dormir_A",
+     "at": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 900,
+   "parts": [
+    {
+     "id": "corpo",
+     "part": "m20dorm_A_cheio",
+     "at": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 1000,
+   "parts": [
+    {
+     "id": "corpo",
+     "part": "m20dorm_A_meio",
+     "at": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

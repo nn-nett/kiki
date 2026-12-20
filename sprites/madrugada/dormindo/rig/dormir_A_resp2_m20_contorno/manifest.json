@@ -1,0 +1,20 @@
+{
+  "name": "dormir_A_resp2_m20_contorno",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "dormir_A_resp2_m20_contorno_0.png",
+      "duration": 900,
+      "airborne": false
+    },
+    {
+      "file": "dormir_A_resp2_m20_contorno_1.png",
+      "duration": 1200,
+      "airborne": false
+    }
+  ]
+}

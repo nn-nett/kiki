@@ -1,0 +1,1173 @@
+{
+ "name": "olhar_tras_abanar_m20",
+ "canvas": [
+  32,
+  32
+ ],
+ "loop": true,
+ "variants": {
+  "contorno": [
+   {
+    "filter": "outline",
+    "opts": {
+     "color": "G"
+    }
+   }
+  ],
+  "esquerda": [
+   "mirror"
+  ]
+ },
+ "frames": [
+  {
+   "duration": 300,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_base",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 110,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_base",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 90,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_virar2A_p2",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      -1,
+      2
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_tras",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_frente",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_tras",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_frente",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_tras",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_frente",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_tras",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_frente",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_tras",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_frente",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_tras",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_frente",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_tras",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_frente",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_tras",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_frente",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_tras",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 50,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_olhar_tras_pata",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_virarA2_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head_tras_relax",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe_frente",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 110,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_virar2A_p2",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      1
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "duration": 400,
+   "parts": [
+    {
+     "id": "legs",
+     "part": "legs_base",
+     "at": [
+      0,
+      19
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "torso",
+     "part": "torso_semrabo",
+     "at": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "head",
+     "part": "head",
+     "attach": "torso.pescoco",
+     "offset": [
+      0,
+      0
+     ]
+    },
+    {
+     "id": "rabo",
+     "part": "m20rabo_pe",
+     "at": [
+      3,
+      14
+     ],
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+# Kiara 32 — cabeça virada pra trás do coçar a orelha (m20): o head_tras_relax (aprovado no olhar pra trás) com 1 px
+# a mais na nuca (linha 9, coluna 13); no coçar a cabeça vai pra trás e esse entalhe da nuca ficava à mostra
+# @anchor 6,13
+# @role cabeca
+................
+................
+....XX.......XKX
+....XDX.....XttX
+....XttX..KKXttX
+....KKKKKKKKtttK
+....KXKKKKKXttK.
+...XKKKKKKKKttX.
+...GKKGGGKKKKK..
+...KKKXBEGKKKK..
+..XXWWXeEGKKKX..
+.XXWWWGKDtKKKX..
+.XXWWWWGttXKKX..
+..KKKGtttXKKKX..
+...GGGtttXKKKX..

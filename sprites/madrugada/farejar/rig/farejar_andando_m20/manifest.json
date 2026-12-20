@@ -1,0 +1,40 @@
+{
+  "name": "farejar_andando_m20",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "farejar_andando_m20_0.png",
+      "duration": 100,
+      "airborne": false
+    },
+    {
+      "file": "farejar_andando_m20_1.png",
+      "duration": 100,
+      "airborne": false
+    },
+    {
+      "file": "farejar_andando_m20_2.png",
+      "duration": 100,
+      "airborne": false
+    },
+    {
+      "file": "farejar_andando_m20_3.png",
+      "duration": 100,
+      "airborne": false
+    },
+    {
+      "file": "farejar_andando_m20_4.png",
+      "duration": 100,
+      "airborne": false
+    },
+    {
+      "file": "farejar_andando_m20_5.png",
+      "duration": 100,
+      "airborne": false
+    }
+  ]
+}

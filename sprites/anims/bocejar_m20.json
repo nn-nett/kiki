@@ -1,0 +1,22 @@
+{
+  "name": "bocejar_m20",
+  "canvas": [32, 32],
+  "loop": true,
+  "sequence": [0, 1, 2, 3, 4, 3, 5, 0],
+  "variants": {
+    "contorno": [{"filter": "outline", "opts": {"color": "G"}}],
+    "esquerda": ["mirror"]
+  },
+  "frames": [
+    {"duration": 400, "parts": [
+      {"id": "legs", "part": "legs_base", "at": [0, 19]},
+      {"id": "torso", "part": "torso", "at": [0, 0]},
+      {"id": "head", "part": "head", "attach": "torso.pescoco", "offset": [0, 0]}
+    ]},
+    {"base": 0, "duration": 140, "set": {"head": {"part": "m20esp_head_boceja0", "offset": [0, 1]}}},
+    {"base": 0, "duration": 140, "set": {"head": {"part": "m20esp_head_boceja1", "offset": [0, 0]}}},
+    {"base": 0, "duration": 160, "set": {"head": {"part": "m20esp_head_boceja2", "offset": [0, 0]}}},
+    {"base": 0, "duration": 900, "set": {"head": {"part": "m20esp_head_boceja3", "offset": [0, 0]}}},
+    {"base": 0, "duration": 120, "set": {"head": {"part": "m20esp_head_boceja1m", "offset": [0, 0]}}}
+  ]
+}

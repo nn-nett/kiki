@@ -1,0 +1,26 @@
+{
+  "name": "parada_abanar_borrado_2x",
+  "canvas": [
+    64,
+    64
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "parada_abanar_borrado_2x_0.png",
+      "duration": 45
+    },
+    {
+      "file": "parada_abanar_borrado_2x_1.png",
+      "duration": 35
+    },
+    {
+      "file": "parada_abanar_borrado_2x_2.png",
+      "duration": 45
+    },
+    {
+      "file": "parada_abanar_borrado_2x_3.png",
+      "duration": 35
+    }
+  ]
+}

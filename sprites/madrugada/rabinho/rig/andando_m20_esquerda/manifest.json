@@ -1,0 +1,40 @@
+{
+  "name": "andando_m20_esquerda",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "andando_m20_esquerda_0.png",
+      "duration": 100,
+      "airborne": false
+    },
+    {
+      "file": "andando_m20_esquerda_1.png",
+      "duration": 100,
+      "airborne": false
+    },
+    {
+      "file": "andando_m20_esquerda_2.png",
+      "duration": 100,
+      "airborne": false
+    },
+    {
+      "file": "andando_m20_esquerda_3.png",
+      "duration": 100,
+      "airborne": false
+    },
+    {
+      "file": "andando_m20_esquerda_4.png",
+      "duration": 100,
+      "airborne": false
+    },
+    {
+      "file": "andando_m20_esquerda_5.png",
+      "duration": 100,
+      "airborne": false
+    }
+  ]
+}

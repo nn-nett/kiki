@@ -1,0 +1,55 @@
+{
+  "name": "espreguicar_m20_contorno",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "espreguicar_m20_contorno_0.png",
+      "duration": 400,
+      "airborne": false
+    },
+    {
+      "file": "espreguicar_m20_contorno_1.png",
+      "duration": 110,
+      "airborne": false
+    },
+    {
+      "file": "espreguicar_m20_contorno_2.png",
+      "duration": 110,
+      "airborne": false
+    },
+    {
+      "file": "espreguicar_m20_contorno_3.png",
+      "duration": 110,
+      "airborne": false
+    },
+    {
+      "file": "espreguicar_m20_contorno_4.png",
+      "duration": 1100,
+      "airborne": false
+    },
+    {
+      "file": "espreguicar_m20_contorno_3.png",
+      "duration": 110,
+      "airborne": false
+    },
+    {
+      "file": "espreguicar_m20_contorno_2.png",
+      "duration": 110,
+      "airborne": false
+    },
+    {
+      "file": "espreguicar_m20_contorno_1.png",
+      "duration": 110,
+      "airborne": false
+    },
+    {
+      "file": "espreguicar_m20_contorno_0.png",
+      "duration": 400,
+      "airborne": false
+    }
+  ]
+}

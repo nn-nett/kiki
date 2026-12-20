@@ -1,0 +1,6 @@
+# rabinho m20 (madrugada 20/12): encolhido/medo, opção B: segue a coluna e cai pra trás e pra baixo
+# @anchor 1,0
+# @role rabo
+..K
+XKK
+X..

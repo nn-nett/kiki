@@ -1,0 +1,25 @@
+{
+  "name": "dormir_D_resp3_m20_esquerda",
+  "canvas": [
+    44,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "dormir_D_resp3_m20_esquerda_0.png",
+      "duration": 1200,
+      "airborne": false
+    },
+    {
+      "file": "dormir_D_resp3_m20_esquerda_1.png",
+      "duration": 900,
+      "airborne": false
+    },
+    {
+      "file": "dormir_D_resp3_m20_esquerda_2.png",
+      "duration": 1000,
+      "airborne": false
+    }
+  ]
+}

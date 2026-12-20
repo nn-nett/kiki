@@ -1,0 +1,50 @@
+{
+  "name": "bocejar_m20_contorno",
+  "canvas": [
+    32,
+    32
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "file": "bocejar_m20_contorno_0.png",
+      "duration": 400,
+      "airborne": false
+    },
+    {
+      "file": "bocejar_m20_contorno_1.png",
+      "duration": 140,
+      "airborne": false
+    },
+    {
+      "file": "bocejar_m20_contorno_2.png",
+      "duration": 140,
+      "airborne": false
+    },
+    {
+      "file": "bocejar_m20_contorno_3.png",
+      "duration": 160,
+      "airborne": false
+    },
+    {
+      "file": "bocejar_m20_contorno_4.png",
+      "duration": 900,
+      "airborne": false
+    },
+    {
+      "file": "bocejar_m20_contorno_3.png",
+      "duration": 160,
+      "airborne": false
+    },
+    {
+      "file": "bocejar_m20_contorno_5.png",
+      "duration": 120,
+      "airborne": false
+    },
+    {
+      "file": "bocejar_m20_contorno_0.png",
+      "duration": 400,
+      "airborne": false
+    }
+  ]
+}

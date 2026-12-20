@@ -1,0 +1,123 @@
+{
+  "name": "galope_amplo_m20",
+  "canvas": [
+    36,
+    32
+  ],
+  "loop": true,
+  "step_px": 2,
+  "sequence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "variants": {
+    "contorno": [
+      {
+        "filter": "outline",
+        "opts": {
+          "color": "G"
+        }
+      }
+    ],
+    "esquerda": [
+      "mirror"
+    ]
+  },
+  "frames": [
+    {
+      "duration": 75,
+      "airborne": false,
+      "parts": [
+        {
+          "id": "legs",
+          "part": "m20gal_b_pernas0",
+          "at": [
+            0,
+            19
+          ]
+        },
+        {
+          "id": "torso",
+          "part": "m20gal_b_tronco0",
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "head",
+          "part": "head_run",
+          "attach": "torso.pescoco",
+          "offset": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": 0,
+      "airborne": false,
+      "set": {
+        "legs": {
+          "part": "m20gal_b_pernas1"
+        },
+        "torso": {
+          "part": "m20gal_b_tronco1"
+        }
+      }
+    },
+    {
+      "base": 0,
+      "airborne": true,
+      "set": {
+        "legs": {
+          "part": "m20gal_b_pernas2"
+        },
+        "torso": {
+          "part": "m20gal_b_tronco2"
+        }
+      }
+    },
+    {
+      "base": 0,
+      "airborne": false,
+      "set": {
+        "legs": {
+          "part": "m20gal_b_pernas3"
+        },
+        "torso": {
+          "part": "m20gal_b_tronco3"
+        }
+      }
+    },
+    {
+      "base": 0,
+      "airborne": false,
+      "set": {
+        "legs": {
+          "part": "m20gal_b_pernas4"
+        },
+        "torso": {
+          "part": "m20gal_b_tronco4"
+        }
+      }
+    },
+    {
+      "base": 0,
+      "airborne": true,
+      "set": {
+        "legs": {
+          "part": "m20gal_b_pernas5"
+        },
+        "torso": {
+          "part": "m20gal_b_tronco5"
+        }
+      }
+    }
+  ]
+}
