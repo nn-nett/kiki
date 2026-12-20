@@ -1,0 +1,25 @@
+{
+ "receita": "sprites/anims/walk_b.json",
+ "quadros": 6,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  100,
+  100,
+  100,
+  100,
+  100,
+  100
+ ],
+ "loop": true,
+ "pecas": [
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "6 de 6",
+ "titulo": "Andando, trote B",
+ "status": "validado",
+ "motivo": "Aprovado em 15/10 (\"o trote b tá ótimo\"). É o andar que o app usa hoje.",
+ "onde_fica_a_fonte": "sprites/final/frames/andando/"
+}

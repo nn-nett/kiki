@@ -1,0 +1,22 @@
+{
+ "receita": "sprites/anims/rabo_encolhido_caido_m20.json",
+ "quadros": 1,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  800
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo",
+  "rabo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "1 de 1",
+ "titulo": "Rabinho encolhido caído",
+ "status": "sem-avaliacao",
+ "motivo": "Segue a coluna e cai pra trás. A opção que segue a coluna sem cair foi a aprovada.",
+ "onde_fica_a_fonte": "sprites/madrugada/rabinho/rig/rabo_encolhido_caido_m20/"
+}

@@ -1,0 +1,18 @@
+{
+ "quadros": 2,
+ "canvas": [
+  64,
+  64
+ ],
+ "tempos_ms": [
+  130,
+  130
+ ],
+ "pecas": [
+  "quadro inteiro"
+ ],
+ "titulo": "Respiração ofegante em resolução dobrada",
+ "status": "em-andamento",
+ "motivo": "Aprovada em 19/12, mas é 64x64 e o projeto é \"só 32\": falta decidir como entra no app.",
+ "onde_fica_a_fonte": "sprites/parts/32x2/ofegante_M2x/"
+}

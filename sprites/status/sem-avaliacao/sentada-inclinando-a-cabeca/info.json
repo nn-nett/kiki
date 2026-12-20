@@ -1,0 +1,28 @@
+{
+ "receita": "sprites/anims/sentada_cabeca_m20.json",
+ "quadros": 8,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  600,
+  600,
+  600,
+  600,
+  600,
+  600,
+  600,
+  600
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "8 de 8",
+ "titulo": "Sentada, inclinando a cabeça",
+ "status": "sem-avaliacao",
+ "motivo": "A cabeça desce 1 px por duas respirações.",
+ "onde_fica_a_fonte": "sprites/madrugada/sentada/rig/sentada_cabeca_m20/"
+}

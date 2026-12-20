@@ -1,0 +1,638 @@
+[
+ {
+  "status": "validado",
+  "titulo": "Parada (pose base)",
+  "motivo": "Pose base aprovada, já no app.",
+  "pasta": "sprites/status/validado/parada-pose-base"
+ },
+ {
+  "status": "validado",
+  "titulo": "Andando, trote B",
+  "motivo": "Aprovado em 15/10 (\"o trote b tá ótimo\"). É o andar que o app usa hoje.",
+  "pasta": "sprites/status/validado/andando-trote-b"
+ },
+ {
+  "status": "validado",
+  "titulo": "Andando (andar oficial de 20/12)",
+  "motivo": "Você aprovou em 20/12 como andar oficial. Foi feito no chat e ainda não está no repositório nem no app.",
+  "pasta": "sprites/status/validado/andando-andar-oficial-de-20-12"
+ },
+ {
+  "status": "validado",
+  "titulo": "Latindo com tranco",
+  "motivo": "Aprovado (\"o latido com tranco tá perfeito\"), já no app.",
+  "pasta": "sprites/status/validado/latindo-com-tranco"
+ },
+ {
+  "status": "validado",
+  "titulo": "Piscando",
+  "motivo": "Aprovado em 15/10. O olho fechado é um remendo que cai por cima de qualquer cabeça.",
+  "pasta": "sprites/status/validado/piscando"
+ },
+ {
+  "status": "validado",
+  "titulo": "Ofegante parada",
+  "motivo": "Validado em 15/10 e no app. Você pediu outra respiração; as opções estão em \"Sem avaliação\".",
+  "pasta": "sprites/status/validado/ofegante-parada"
+ },
+ {
+  "status": "validado",
+  "titulo": "Andando ofegante",
+  "motivo": "Aprovado em 15/10 (\"andando tá ok, perfeito\"). No app é o andar com a boca ofegante por cima, cada um no seu ritmo; aqui, a prévia da receita.",
+  "pasta": "sprites/status/validado/andando-ofegante"
+ },
+ {
+  "status": "validado",
+  "titulo": "Olhar pra trás com a patinha",
+  "motivo": "Aprovado em 19/12 (\"tá perfeito\"), já em sprites/final.",
+  "pasta": "sprites/status/validado/olhar-pra-tras-com-a-patinha"
+ },
+ {
+  "status": "validado",
+  "titulo": "Levantar (de deitada até parada)",
+  "motivo": "Você aprovou em 20/12. Ainda não entrou em sprites/final.",
+  "pasta": "sprites/status/validado/levantar-de-deitada-ate-parada"
+ },
+ {
+  "status": "validado",
+  "titulo": "Piscar com sono",
+  "motivo": "Você aprovou em 20/12. Ainda não entrou em sprites/final.",
+  "pasta": "sprites/status/validado/piscar-com-sono"
+ },
+ {
+  "status": "validado",
+  "titulo": "Rabinho encolhido",
+  "motivo": "Você aprovou em 20/12: o toquinho segue a linha das costas, sem subir.",
+  "pasta": "sprites/status/validado/rabinho-encolhido"
+ },
+ {
+  "status": "validado",
+  "titulo": "Deitada encolhida, olhando pra frente",
+  "motivo": "Você aprovou com o ajuste: respira subindo 1 pixel inteiro, sem cinza. Feita no chat, não está no repositório.",
+  "pasta": "sprites/status/validado/deitada-encolhida-olhando-pra-frente"
+ },
+ {
+  "status": "em-andamento",
+  "titulo": "Espreguiçar",
+  "motivo": "Aprovado, menos o último quadro: o fim tem que ser a posição mais espreguiçada (frente esticada, peito baixo, bumbum alto).",
+  "pasta": "sprites/status/em-andamento/espreguicar"
+ },
+ {
+  "status": "em-andamento",
+  "titulo": "Andando com rabinho em pé",
+  "motivo": "Falta você confirmar se é o \"rabo em pé pra trás\" que você gostou.",
+  "pasta": "sprites/status/em-andamento/andando-com-rabinho-em-pe"
+ },
+ {
+  "status": "em-andamento",
+  "titulo": "Respiração ofegante em resolução dobrada",
+  "motivo": "Aprovada em 19/12, mas é 64x64 e o projeto é \"só 32\": falta decidir como entra no app.",
+  "pasta": "sprites/status/em-andamento/respiracao-ofegante-em-resolucao-dobrada"
+ },
+ {
+  "status": "em-andamento",
+  "titulo": "Vídeo da deitada no Kling",
+  "motivo": "Aprovado por 20 créditos, esperando sair da fila. Saldo: cerca de 30 créditos.",
+  "pasta": "sprites/status/em-andamento/video-da-deitada-no-kling"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Correndo ou trotando",
+  "motivo": "O correndo feito à mão ficou ruim e a folha do Kling foi descartada. Precisa de um novo, no estilo do andar aprovado.",
+  "pasta": "sprites/status/falta-fazer/correndo-ou-trotando"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Comendo, com o potinho",
+  "motivo": "Sem arte. O potinho é bege-pedra (ração) com uma vasilha escura de água, como na foto do perfil.",
+  "pasta": "sprites/status/falta-fazer/comendo-com-o-potinho"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Câmera noturna",
+  "motivo": "Sem arte. Silhueta escura com os olhos brancos brilhando, como nas fotos da câmera.",
+  "pasta": "sprites/status/falta-fazer/camera-noturna"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Passeio de coleira",
+  "motivo": "Sem arte. Peitoral teal e guia preta e amarela na diagonal.",
+  "pasta": "sprites/status/falta-fazer/passeio-de-coleira"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Fazendo cocô, e o cocô",
+  "motivo": "Sem arte. O cocô é um objeto de uns 8x8 com brilho de \"fresquinho\".",
+  "pasta": "sprites/status/falta-fazer/fazendo-coco-e-o-coco"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Suéter listrado",
+  "motivo": "Sem arte. Suéter preto com listras brancas por cima do corpo, sem pegar na cabeça.",
+  "pasta": "sprites/status/falta-fazer/sueter-listrado"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Transições entre estados",
+  "motivo": "Sem arte. Pedidas em 14/10: parada → andando, andando → parada, parada → latindo, 1 a 3 quadros cada.",
+  "pasta": "sprites/status/falta-fazer/transicoes-entre-estados"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Meia-volta no app",
+  "motivo": "O app hoje só espelha a Kiara quando ela muda de lado. A meia-volta desenhada (em \"Sem avaliação\") ainda não foi avaliada.",
+  "pasta": "sprites/status/falta-fazer/meia-volta-no-app"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Dormindo enrolada de frente",
+  "motivo": "Você decidiu não usar.",
+  "pasta": "sprites/status/descartado/dormindo-enrolada-de-frente"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Folha trotando e galopando do Kling",
+  "motivo": "Descartada por você.",
+  "pasta": "sprites/status/descartado/folha-trotando-e-galopando-do-kling"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Deitar",
+  "motivo": "Parada até deitada dormindo, 8 quadros.",
+  "pasta": "sprites/status/sem-avaliacao/deitar"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Piscar com sono, deitada",
+  "motivo": "O piscar com sono com ela deitada de cabeça erguida.",
+  "pasta": "sprites/status/sem-avaliacao/piscar-com-sono-deitada"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Dormindo de barriga, respirando (2 quadros)",
+  "motivo": "Só as costas sobem 1 px.",
+  "pasta": "sprites/status/sem-avaliacao/dormindo-de-barriga-respirando-2-quadros"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Dormindo de barriga, respirando (3 quadros)",
+  "motivo": "Inspira num passo e solta em dois.",
+  "pasta": "sprites/status/sem-avaliacao/dormindo-de-barriga-respirando-3-quadros"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Dormindo no travesseiro, respirando (2 quadros)",
+  "motivo": "Quadro 44x32.",
+  "pasta": "sprites/status/sem-avaliacao/dormindo-no-travesseiro-respirando-2-quadros"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Dormindo no travesseiro, respirando (3 quadros)",
+  "motivo": "Quadro 44x32.",
+  "pasta": "sprites/status/sem-avaliacao/dormindo-no-travesseiro-respirando-3-quadros"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Bocejar",
+  "motivo": "Só troca a cabeça; cai por cima de qualquer corpo.",
+  "pasta": "sprites/status/sem-avaliacao/bocejar"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Sentar",
+  "motivo": "Parada até sentada, a traseira desce em 3 passos.",
+  "pasta": "sprites/status/sem-avaliacao/sentar"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Sentada respirando",
+  "motivo": "Respiração bem sutil, só a quina do peito.",
+  "pasta": "sprites/status/sem-avaliacao/sentada-respirando"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Sentada, inclinando a cabeça",
+  "motivo": "A cabeça desce 1 px por duas respirações.",
+  "pasta": "sprites/status/sem-avaliacao/sentada-inclinando-a-cabeca"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Sentada dando a patinha",
+  "motivo": "A pata da frente sobe e estica.",
+  "pasta": "sprites/status/sem-avaliacao/sentada-dando-a-patinha"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Levantar da sentada",
+  "motivo": "O sentar ao contrário.",
+  "pasta": "sprites/status/sem-avaliacao/levantar-da-sentada"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Farejar o chão, parada",
+  "motivo": "A cabeça desce até o chão, fareja 4 vezes e volta.",
+  "pasta": "sprites/status/sem-avaliacao/farejar-o-chao-parada"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Farejar andando",
+  "motivo": "O trote B com a cabeça baixa.",
+  "pasta": "sprites/status/sem-avaliacao/farejar-andando"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Coçar a orelha (em pé)",
+  "motivo": "Em 3 patas, porque não havia sentada aprovada.",
+  "pasta": "sprites/status/sem-avaliacao/cocar-a-orelha-em-pe"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Sacudir",
+  "motivo": "Cabeça balança, orelhas trocam de lado, corpo vai e volta 1 px.",
+  "pasta": "sprites/status/sem-avaliacao/sacudir"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Pulinho",
+  "motivo": "Quadro 40x32, anda 8 px no pulo.",
+  "pasta": "sprites/status/sem-avaliacao/pulinho"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Rabinho em pé, parada",
+  "motivo": "Posição-base do toquinho na parada.",
+  "pasta": "sprites/status/sem-avaliacao/rabinho-em-pe-parada"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Rabinho em pé, olhando pra trás",
+  "motivo": "Posição-base do toquinho olhando pra trás.",
+  "pasta": "sprites/status/sem-avaliacao/rabinho-em-pe-olhando-pra-tras"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Rabinho encolhido caído",
+  "motivo": "Segue a coluna e cai pra trás. A opção que segue a coluna sem cair foi a aprovada.",
+  "pasta": "sprites/status/sem-avaliacao/rabinho-encolhido-caido"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Abanando em pé, seco",
+  "motivo": "2 quadros de 50 ms. Foi a sugestão da madrugada.",
+  "pasta": "sprites/status/sem-avaliacao/abanando-em-pe-seco"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Abanando em pé, com o meio",
+  "motivo": "Lado, meio, outro lado, meio.",
+  "pasta": "sprites/status/sem-avaliacao/abanando-em-pe-com-o-meio"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Abanando em pé, borrado",
+  "motivo": "O quadro do meio com a ponta mais clara.",
+  "pasta": "sprites/status/sem-avaliacao/abanando-em-pe-borrado"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Olhando pra trás e abanando, seco",
+  "motivo": "Só a pose olhando, abanando sem parar.",
+  "pasta": "sprites/status/sem-avaliacao/olhando-pra-tras-e-abanando-seco"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Olhando pra trás e abanando, borrado",
+  "motivo": "Igual, com o borrão leve.",
+  "pasta": "sprites/status/sem-avaliacao/olhando-pra-tras-e-abanando-borrado"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Olha pra trás, abana e volta",
+  "motivo": "Mesma ida e volta do olhar pra trás aprovado.",
+  "pasta": "sprites/status/sem-avaliacao/olha-pra-tras-abana-e-volta"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Andando com o rabinho parado",
+  "motivo": "O toquinho não acompanha o balanço do corpo.",
+  "pasta": "sprites/status/sem-avaliacao/andando-com-o-rabinho-parado"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Reação ao toque",
+  "motivo": "Agacha, pulinho de 1 px, pousa e abana.",
+  "pasta": "sprites/status/sem-avaliacao/reacao-ao-toque"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Abanando em pé, seco (resolução dobrada)",
+  "motivo": "Toquinho girando na base, em 64x64.",
+  "pasta": "sprites/status/sem-avaliacao/abanando-em-pe-seco-resolucao-dobrada"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Abanando em pé, com o meio (resolução dobrada)",
+  "motivo": "Toquinho girando na base, em 64x64.",
+  "pasta": "sprites/status/sem-avaliacao/abanando-em-pe-com-o-meio-resolucao-dobrada"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Abanando em pé, borrado (resolução dobrada)",
+  "motivo": "Toquinho girando na base, em 64x64.",
+  "pasta": "sprites/status/sem-avaliacao/abanando-em-pe-borrado-resolucao-dobrada"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Olhando pra trás e abanando, seco (resolução dobrada)",
+  "motivo": "Toquinho girando na base, em 64x64.",
+  "pasta": "sprites/status/sem-avaliacao/olhando-pra-tras-e-abanando-seco-resolucao-dobrada"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Olhando pra trás e abanando, borrado (resolução dobrada)",
+  "motivo": "Toquinho girando na base, em 64x64.",
+  "pasta": "sprites/status/sem-avaliacao/olhando-pra-tras-e-abanando-borrado-resolucao-dobrada"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Olha pra trás, abana e volta (resolução dobrada)",
+  "motivo": "Toquinho girando na base, em 64x64.",
+  "pasta": "sprites/status/sem-avaliacao/olha-pra-tras-abana-e-volta-resolucao-dobrada"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Meia-volta (rodada 5)",
+  "motivo": "Começa na parada e termina virada pro outro lado. Esperando sua avaliação desde 11/11.",
+  "pasta": "sprites/status/sem-avaliacao/meia-volta-rodada-5"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Olhar pra você (rodada 5)",
+  "motivo": "Vira a cabeça de frente, pisca com os dois olhos e volta. Ideia pra reação ao mouse.",
+  "pasta": "sprites/status/sem-avaliacao/olhar-pra-voce-rodada-5"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Ofegante parada, opção A2",
+  "motivo": "A barriga toda estufa.",
+  "pasta": "sprites/status/sem-avaliacao/ofegante-parada-opcao-a2"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Ofegante parada, opção meio-termo",
+  "motivo": "Peito e metade da barriga. Era a sugestão.",
+  "pasta": "sprites/status/sem-avaliacao/ofegante-parada-opcao-meio-termo"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Ofegante parada, opção A3",
+  "motivo": "Só o peito.",
+  "pasta": "sprites/status/sem-avaliacao/ofegante-parada-opcao-a3"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Dormindo de barriga (A)",
+  "motivo": "Opção de pose dormindo, quadro parado.",
+  "pasta": "sprites/status/sem-avaliacao/dormindo-de-barriga-a"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Dormindo enrolada de lado (B)",
+  "motivo": "Opção de pose dormindo, quadro parado.",
+  "pasta": "sprites/status/sem-avaliacao/dormindo-enrolada-de-lado-b"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Dormindo apoiada no travesseiro (C)",
+  "motivo": "Quadro 44x32.",
+  "pasta": "sprites/status/sem-avaliacao/dormindo-apoiada-no-travesseiro-c"
+ },
+ {
+  "status": "sem-avaliacao",
+  "titulo": "Dormindo em cima do travesseiro (D)",
+  "motivo": "Quadro 44x32. Era a sugestão.",
+  "pasta": "sprites/status/sem-avaliacao/dormindo-em-cima-do-travesseiro-d"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Correndo, tentativa: Galope amplo (20/12)",
+  "motivo": "Feito à mão; o correndo feito à mão ficou ruim (você, 20/12). Serve de referência pro novo.",
+  "pasta": "sprites/status/falta-fazer/correndo-tentativa-galope-amplo-20-12"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Correndo, tentativa: Galope suave (20/12)",
+  "motivo": "Feito à mão; o correndo feito à mão ficou ruim (você, 20/12). Serve de referência pro novo.",
+  "pasta": "sprites/status/falta-fazer/correndo-tentativa-galope-suave-20-12"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Correndo, tentativa: Galope v5",
+  "motivo": "Feito à mão; o correndo feito à mão ficou ruim (você, 20/12). Serve de referência pro novo.",
+  "pasta": "sprites/status/falta-fazer/correndo-tentativa-galope-v5"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Correndo, tentativa: Galope v5, pescoço +2",
+  "motivo": "Feito à mão; o correndo feito à mão ficou ruim (você, 20/12). Serve de referência pro novo.",
+  "pasta": "sprites/status/falta-fazer/correndo-tentativa-galope-v5-pescoco-2"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Correndo, tentativa: Galope v5, pescoço +4",
+  "motivo": "Feito à mão; o correndo feito à mão ficou ruim (você, 20/12). Serve de referência pro novo.",
+  "pasta": "sprites/status/falta-fazer/correndo-tentativa-galope-v5-pescoco-4"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Correndo, tentativa: Corrida v4",
+  "motivo": "Feito à mão; o correndo feito à mão ficou ruim (você, 20/12). Serve de referência pro novo.",
+  "pasta": "sprites/status/falta-fazer/correndo-tentativa-corrida-v4"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Correndo, tentativa: Corrida v4, pescoço +2",
+  "motivo": "Feito à mão; o correndo feito à mão ficou ruim (você, 20/12). Serve de referência pro novo.",
+  "pasta": "sprites/status/falta-fazer/correndo-tentativa-corrida-v4-pescoco-2"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Correndo, tentativa: Corrida v4, pescoço +4",
+  "motivo": "Feito à mão; o correndo feito à mão ficou ruim (você, 20/12). Serve de referência pro novo.",
+  "pasta": "sprites/status/falta-fazer/correndo-tentativa-corrida-v4-pescoco-4"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Correndo, tentativa: Corrida v4, corpo +3",
+  "motivo": "Feito à mão; o correndo feito à mão ficou ruim (você, 20/12). Serve de referência pro novo.",
+  "pasta": "sprites/status/falta-fazer/correndo-tentativa-corrida-v4-corpo-3"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Correndo, tentativa: Corrida v4, corpo +4",
+  "motivo": "Feito à mão; o correndo feito à mão ficou ruim (você, 20/12). Serve de referência pro novo.",
+  "pasta": "sprites/status/falta-fazer/correndo-tentativa-corrida-v4-corpo-4"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Correndo, tentativa: Corrida v4, cabeça mais baixa A",
+  "motivo": "Feito à mão; o correndo feito à mão ficou ruim (você, 20/12). Serve de referência pro novo.",
+  "pasta": "sprites/status/falta-fazer/correndo-tentativa-corrida-v4-cabeca-mais-baixa-a"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Correndo, tentativa: Corrida v4, cabeça mais baixa B",
+  "motivo": "Feito à mão; o correndo feito à mão ficou ruim (você, 20/12). Serve de referência pro novo.",
+  "pasta": "sprites/status/falta-fazer/correndo-tentativa-corrida-v4-cabeca-mais-baixa-b"
+ },
+ {
+  "status": "falta-fazer",
+  "titulo": "Correndo, tentativa: Corrida v3 com a cabeça de corrida",
+  "motivo": "Feito à mão; o correndo feito à mão ficou ruim (você, 20/12). Serve de referência pro novo.",
+  "pasta": "sprites/status/falta-fazer/correndo-tentativa-corrida-v3-com-a-cabeca-de-corrida"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Andar só com as patinhas",
+  "motivo": "Substituído: reprovado.",
+  "pasta": "sprites/status/descartado/andar-so-com-as-patinhas"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Trote A",
+  "motivo": "Substituído: ficou o trote B.",
+  "pasta": "sprites/status/descartado/trote-a"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Latido sem tranco",
+  "motivo": "Substituído: ficou o com tranco.",
+  "pasta": "sprites/status/descartado/latido-sem-tranco"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Latido com \"AU!\" escrito",
+  "motivo": "Substituído: ficou o com tranco.",
+  "pasta": "sprites/status/descartado/latido-com-au-escrito"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Ofegante, língua A (antiga)",
+  "motivo": "Substituído: virou o ofegante validado.",
+  "pasta": "sprites/status/descartado/ofegante-lingua-a-antiga"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Ofegante, língua B",
+  "motivo": "Substituído: ficou a língua A.",
+  "pasta": "sprites/status/descartado/ofegante-lingua-b"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Andando ofegante W1",
+  "motivo": "Substituído: ficou a composição.",
+  "pasta": "sprites/status/descartado/andando-ofegante-w1"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Andando ofegante W2",
+  "motivo": "Substituído: ficou a composição.",
+  "pasta": "sprites/status/descartado/andando-ofegante-w2"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Andando ofegante W3",
+  "motivo": "Substituído: ficou a composição.",
+  "pasta": "sprites/status/descartado/andando-ofegante-w3"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Parada com cabeça solta",
+  "motivo": "Substituído: é a parada, só montada em peças.",
+  "pasta": "sprites/status/descartado/parada-com-cabeca-solta"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Abanar (rascunho de 19/12)",
+  "motivo": "Substituído: refeito na madrugada.",
+  "pasta": "sprites/status/descartado/abanar-rascunho-de-19-12"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Olhar pra trás com rabo (rascunho de 19/12)",
+  "motivo": "Substituído: refeito na madrugada.",
+  "pasta": "sprites/status/descartado/olhar-pra-tras-com-rabo-rascunho-de-19-12"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Olhar pra trás, rodada 5",
+  "motivo": "Substituído: trocado pelo olhar pra trás com a patinha (19/12).",
+  "pasta": "sprites/status/descartado/olhar-pra-tras-rodada-5"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Olhar pra trás, rodada 1",
+  "motivo": "Substituído: rodada antiga.",
+  "pasta": "sprites/status/descartado/olhar-pra-tras-rodada-1"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Olhar pra trás, rodada 2",
+  "motivo": "Substituído: rodada antiga.",
+  "pasta": "sprites/status/descartado/olhar-pra-tras-rodada-2"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Olhar pra trás, rodada 3",
+  "motivo": "Substituído: rodada antiga.",
+  "pasta": "sprites/status/descartado/olhar-pra-tras-rodada-3"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Olhar pra trás, rodada 4a",
+  "motivo": "Substituído: rodada antiga.",
+  "pasta": "sprites/status/descartado/olhar-pra-tras-rodada-4a"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Olhar pra trás, rodada 4b",
+  "motivo": "Substituído: rodada antiga.",
+  "pasta": "sprites/status/descartado/olhar-pra-tras-rodada-4b"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Meia-volta, rodada 1",
+  "motivo": "Substituído: rodada antiga.",
+  "pasta": "sprites/status/descartado/meia-volta-rodada-1"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Meia-volta, rodada 2",
+  "motivo": "Substituído: rodada antiga.",
+  "pasta": "sprites/status/descartado/meia-volta-rodada-2"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Meia-volta, rodada 3",
+  "motivo": "Substituído: rodada antiga.",
+  "pasta": "sprites/status/descartado/meia-volta-rodada-3"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Meia-volta, rodada 4a",
+  "motivo": "Substituído: rodada antiga.",
+  "pasta": "sprites/status/descartado/meia-volta-rodada-4a"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Meia-volta, rodada 4b",
+  "motivo": "Substituído: rodada antiga.",
+  "pasta": "sprites/status/descartado/meia-volta-rodada-4b"
+ },
+ {
+  "status": "descartado",
+  "titulo": "Olhar pra você, rodada 4",
+  "motivo": "Substituído: rodada antiga.",
+  "pasta": "sprites/status/descartado/olhar-pra-voce-rodada-4"
+ }
+]

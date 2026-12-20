@@ -1,0 +1,26 @@
+{
+ "receita": "sprites/anims/farejar_andando_m20.json",
+ "quadros": 6,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  100,
+  100,
+  100,
+  100,
+  100,
+  100
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "6 de 6",
+ "titulo": "Farejar andando",
+ "status": "sem-avaliacao",
+ "motivo": "O trote B com a cabeça baixa.",
+ "onde_fica_a_fonte": "sprites/madrugada/farejar/rig/farejar_andando_m20/"
+}

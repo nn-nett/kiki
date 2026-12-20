@@ -1,0 +1,25 @@
+{
+ "receita": "sprites/anims/run.json",
+ "quadros": 6,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  70,
+  70,
+  70,
+  70,
+  70,
+  70
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "6 de 6",
+ "titulo": "Correndo, tentativa: Corrida v4",
+ "status": "falta-fazer",
+ "motivo": "Feito à mão; o correndo feito à mão ficou ruim (você, 20/12). Serve de referência pro novo."
+}

@@ -1,5 +1,7 @@
 # Kiara Pixel Pal 🐕
 
+**Leia primeiro `AGENTS.md` (regras) e `STATUS.md` (tudo por status, desde 20/12/2026).** O painel antigo foi pra `docs/historico/STATUS-2026-12-19.md`.
+
 Mascote virtual em pixel art da Kiara — Pinscher fêmea, 12 anos, pelagem preta
 com marcações castanhas (tan), orelhas em pé, porte pequeno. **Detalhe essencial:
 pelos grisalhos/brancos no focinho, ao redor dos olhos e espalhados pelo rosto**

@@ -1,0 +1,23 @@
+{
+ "receita": "sprites/anims/abanar_pe_seco_m20.json",
+ "quadros": 2,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  50,
+  50
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo",
+  "rabo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "2 de 2",
+ "titulo": "Abanando em pé, seco",
+ "status": "sem-avaliacao",
+ "motivo": "2 quadros de 50 ms. Foi a sugestão da madrugada.",
+ "onde_fica_a_fonte": "sprites/madrugada/rabinho/rig/abanar_pe_seco_m20/"
+}

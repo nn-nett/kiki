@@ -1,0 +1,22 @@
+{
+ "receita": "sprites/anims/rabo_encolhido_coluna_m20.json",
+ "quadros": 1,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  800
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo",
+  "rabo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "1 de 1",
+ "titulo": "Rabinho encolhido",
+ "status": "validado",
+ "motivo": "Você aprovou em 20/12: o toquinho segue a linha das costas, sem subir.",
+ "onde_fica_a_fonte": "sprites/parts/32/m20rabo_coluna.txt"
+}

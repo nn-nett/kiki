@@ -1,0 +1,33 @@
+{
+ "receita": "sprites/anims/sacudir_m20.json",
+ "quadros": 12,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  250,
+  80,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  60,
+  300
+ ],
+ "loop": false,
+ "pecas": [
+  "cabeca",
+  "corpo",
+  "rabo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "12 de 12",
+ "titulo": "Sacudir",
+ "status": "sem-avaliacao",
+ "motivo": "Cabeça balança, orelhas trocam de lado, corpo vai e volta 1 px.",
+ "onde_fica_a_fonte": "sprites/madrugada/sacudir/rig/sacudir_m20/"
+}

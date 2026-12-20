@@ -1,0 +1,21 @@
+{
+ "receita": "sprites/anims/dormir_D.json",
+ "quadros": 1,
+ "canvas": [
+  44,
+  32
+ ],
+ "tempos_ms": [
+  1000
+ ],
+ "loop": true,
+ "pecas": [
+  "corpo",
+  "objeto"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "1 de 1",
+ "titulo": "Dormindo em cima do travesseiro (D)",
+ "status": "sem-avaliacao",
+ "motivo": "Quadro 44x32. Era a sugestão.",
+ "onde_fica_a_fonte": "sprites/anims/dormir_D.json"
+}

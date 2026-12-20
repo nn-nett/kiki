@@ -1,0 +1,44 @@
+{
+ "receita": "sprites/anims/olhar_tras_abanar_m20.json",
+ "quadros": 23,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  300,
+  110,
+  90,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  110,
+  400
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo",
+  "rabo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "23 de 23",
+ "titulo": "Olha pra trás, abana e volta",
+ "status": "sem-avaliacao",
+ "motivo": "Mesma ida e volta do olhar pra trás aprovado.",
+ "onde_fica_a_fonte": "sprites/madrugada/rabinho/rig/olhar_tras_abanar_m20/"
+}

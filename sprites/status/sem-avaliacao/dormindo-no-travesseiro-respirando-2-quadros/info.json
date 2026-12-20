@@ -1,0 +1,22 @@
+{
+ "receita": "sprites/anims/dormir_D_resp2_m20.json",
+ "quadros": 2,
+ "canvas": [
+  44,
+  32
+ ],
+ "tempos_ms": [
+  900,
+  1200
+ ],
+ "loop": true,
+ "pecas": [
+  "corpo",
+  "objeto"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "2 de 2",
+ "titulo": "Dormindo no travesseiro, respirando (2 quadros)",
+ "status": "sem-avaliacao",
+ "motivo": "Quadro 44x32.",
+ "onde_fica_a_fonte": "sprites/madrugada/dormindo/rig/dormir_D_resp2_m20/"
+}

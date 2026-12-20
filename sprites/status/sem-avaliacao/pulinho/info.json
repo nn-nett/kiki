@@ -1,0 +1,29 @@
+{
+ "receita": "sprites/anims/salto_m20.json",
+ "quadros": 8,
+ "canvas": [
+  40,
+  32
+ ],
+ "tempos_ms": [
+  250,
+  140,
+  70,
+  90,
+  90,
+  80,
+  110,
+  300
+ ],
+ "loop": false,
+ "pecas": [
+  "cabeca",
+  "corpo",
+  "rabo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "8 de 8",
+ "titulo": "Pulinho",
+ "status": "sem-avaliacao",
+ "motivo": "Quadro 40x32, anda 8 px no pulo.",
+ "onde_fica_a_fonte": "sprites/madrugada/sacudir/rig/salto_m20/"
+}

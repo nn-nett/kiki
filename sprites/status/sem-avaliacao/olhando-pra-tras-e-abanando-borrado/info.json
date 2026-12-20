@@ -1,0 +1,25 @@
+{
+ "receita": "sprites/anims/olhar_abanar_borrado_m20.json",
+ "quadros": 4,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  50,
+  40,
+  50,
+  40
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo",
+  "rabo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "4 de 4",
+ "titulo": "Olhando pra trás e abanando, borrado",
+ "status": "sem-avaliacao",
+ "motivo": "Igual, com o borrão leve.",
+ "onde_fica_a_fonte": "sprites/madrugada/rabinho/rig/olhar_abanar_borrado_m20/"
+}

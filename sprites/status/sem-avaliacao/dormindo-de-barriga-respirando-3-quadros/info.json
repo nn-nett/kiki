@@ -1,0 +1,22 @@
+{
+ "receita": "sprites/anims/dormir_A_resp3_m20.json",
+ "quadros": 3,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  1200,
+  900,
+  1000
+ ],
+ "loop": true,
+ "pecas": [
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "3 de 3",
+ "titulo": "Dormindo de barriga, respirando (3 quadros)",
+ "status": "sem-avaliacao",
+ "motivo": "Inspira num passo e solta em dois.",
+ "onde_fica_a_fonte": "sprites/madrugada/dormindo/rig/dormir_A_resp3_m20/"
+}

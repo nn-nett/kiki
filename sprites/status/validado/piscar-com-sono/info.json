@@ -1,0 +1,28 @@
+{
+ "receita": "sprites/anims/piscar_sono_m20.json",
+ "quadros": 8,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  1500,
+  200,
+  450,
+  300,
+  700,
+  250,
+  900,
+  400
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "8 de 8",
+ "titulo": "Piscar com sono",
+ "status": "validado",
+ "motivo": "Você aprovou em 20/12. Ainda não entrou em sprites/final.",
+ "onde_fica_a_fonte": "sprites/madrugada/dormindo/rig/piscar_sono_m20/"
+}

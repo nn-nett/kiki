@@ -1,0 +1,26 @@
+{
+ "receita": "sprites/anims/latir.json",
+ "quadros": 7,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  300,
+  90,
+  170,
+  100,
+  90,
+  170,
+  100
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "7 de 7",
+ "titulo": "Latido sem tranco",
+ "status": "descartado",
+ "motivo": "Substituído: ficou o com tranco."
+}

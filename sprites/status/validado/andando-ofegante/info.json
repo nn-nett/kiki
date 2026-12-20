@@ -1,0 +1,26 @@
+{
+ "receita": "sprites/anims/andar_ofegante.json",
+ "quadros": 6,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  100,
+  100,
+  100,
+  100,
+  100,
+  100
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "6 de 6",
+ "titulo": "Andando ofegante",
+ "status": "validado",
+ "motivo": "Aprovado em 15/10 (\"andando tá ok, perfeito\"). No app é o andar com a boca ofegante por cima, cada um no seu ritmo; aqui, a prévia da receita.",
+ "onde_fica_a_fonte": "sprites/final/aprovadas.json (composição)"
+}

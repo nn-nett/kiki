@@ -1,0 +1,28 @@
+{
+ "receita": "sprites/anims/levantar_m20.json",
+ "quadros": 8,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  600,
+  220,
+  200,
+  400,
+  160,
+  180,
+  160,
+  500
+ ],
+ "loop": false,
+ "pecas": [
+  "cabeca",
+  "corpo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "8 de 8",
+ "titulo": "Levantar (de deitada até parada)",
+ "status": "validado",
+ "motivo": "Você aprovou em 20/12. Ainda não entrou em sprites/final.",
+ "onde_fica_a_fonte": "sprites/madrugada/dormindo/rig/levantar_m20/"
+}

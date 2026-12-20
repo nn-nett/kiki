@@ -1,0 +1,25 @@
+{
+ "receita": "sprites/anims/abanar_pe_borrado_m20.json",
+ "quadros": 4,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  50,
+  40,
+  50,
+  40
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo",
+  "rabo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "4 de 4",
+ "titulo": "Abanando em pé, borrado",
+ "status": "sem-avaliacao",
+ "motivo": "O quadro do meio com a ponta mais clara.",
+ "onde_fica_a_fonte": "sprites/madrugada/rabinho/rig/abanar_pe_borrado_m20/"
+}

@@ -1,0 +1,34 @@
+{
+ "receita": "sprites/anims/olhar_tras_rabo.json",
+ "quadros": 14,
+ "canvas": [
+  32,
+  32
+ ],
+ "tempos_ms": [
+  300,
+  110,
+  90,
+  150,
+  70,
+  70,
+  70,
+  70,
+  70,
+  70,
+  70,
+  160,
+  110,
+  400
+ ],
+ "loop": true,
+ "pecas": [
+  "cabeca",
+  "corpo",
+  "rabo"
+ ],
+ "pecas_somadas_iguais_ao_quadro": "14 de 14",
+ "titulo": "Olhar pra trás com rabo (rascunho de 19/12)",
+ "status": "descartado",
+ "motivo": "Substituído: refeito na madrugada."
+}

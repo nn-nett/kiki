@@ -1,0 +1,20 @@
+{
+ "quadros": 4,
+ "canvas": [
+  64,
+  64
+ ],
+ "tempos_ms": [
+  45,
+  35,
+  45,
+  35
+ ],
+ "pecas": [
+  "quadro inteiro"
+ ],
+ "titulo": "Olhando pra trás e abanando, borrado (resolução dobrada)",
+ "status": "sem-avaliacao",
+ "motivo": "Toquinho girando na base, em 64x64.",
+ "onde_fica_a_fonte": "sprites/madrugada/rabinho/2x/olhar_abanar_borrado_2x/"
+}
